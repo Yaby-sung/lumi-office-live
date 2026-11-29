@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T09:15:01+08:00",
- "generated": "2026-11-29T09:15:04+08:00",
+ "updated": "2026-11-29T11:17:25+08:00",
+ "generated": "2026-11-29T11:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -9,9 +9,9 @@
     "updated": "2026-11-26T06:17:44+08:00"
    },
    "researcher": {
-    "state": "done",
-    "task": "主軸6 精選限時動態初稿",
-    "updated": "2026-11-23T13:20:24+08:00"
+    "state": "working",
+    "task": "企劃 IG 流量影片第二批",
+    "updated": "2026-11-29T11:17:25+08:00"
    },
    "scriptwriter": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-26T21:02:53+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言：寫回覆草稿"
-   },
-   {
-    "time": "2026-11-26T21:03:06+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "AI Persona 11/26 21:00 留言巡查"
-   },
    {
     "time": "2026-11-26T21:05:53+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "IG 第二批錄音稿完成"
+   },
+   {
+    "time": "2026-11-29T11:17:08+08:00",
+    "agent": "researcher",
+    "state": "working",
+    "task": "AI Persona IG 第二批企劃：國外公式"
+   },
+   {
+    "time": "2026-11-29T11:17:25+08:00",
+    "agent": "researcher",
+    "state": "working",
+    "task": "企劃 IG 流量影片第二批"
    }
   ]
  },
