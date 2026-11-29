@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:24:50+08:00",
- "generated": "2026-11-29T12:25:04+08:00",
+ "updated": "2026-11-29T12:25:15+08:00",
+ "generated": "2026-11-29T12:27:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "小鹿回覆修改完成",
-    "updated": "2026-11-29T12:24:50+08:00"
+    "task": "第二批念稿與部落格依小鹿回覆修訂",
+    "updated": "2026-11-29T12:25:15+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-28T21:04:11+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言草稿 Threads 2則"
-   },
    {
     "time": "2026-11-28T21:04:32+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "小鹿回覆修改完成"
+   },
+   {
+    "time": "2026-11-29T12:25:15+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "第二批念稿與部落格依小鹿回覆修訂"
    }
   ]
  },
