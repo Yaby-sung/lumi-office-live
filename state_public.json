@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T13:13:24+08:00",
- "generated": "2026-11-29T13:15:04+08:00",
+ "updated": "2026-11-29T13:16:32+08:00",
+ "generated": "2026-11-29T13:17:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -39,9 +39,9 @@
     "updated": "2026-11-21T13:37:42+08:00"
    },
    "editor": {
-    "state": "working",
-    "task": "AI Persona 剪輯實測（無 ffmpeg 環境）",
-    "updated": "2026-11-29T13:08:26+08:00"
+    "state": "done",
+    "task": "剪輯實測（無 ffmpeg 模擬）",
+    "updated": "2026-11-29T13:16:32+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T11:20:52+08:00",
-    "agent": "researcher",
-    "state": "done",
-    "task": "IG 第二批企劃：國外公式 6 支"
-   },
    {
     "time": "2026-11-29T11:20:53+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "貼文、01/11 文案、念稿 18"
+   },
+   {
+    "time": "2026-11-29T13:16:32+08:00",
+    "agent": "editor",
+    "state": "done",
+    "task": "剪輯實測（無 ffmpeg 模擬）"
    }
   ]
  },
