@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:24:52+08:00",
- "generated": "2026-11-29T11:25:04+08:00",
+ "updated": "2026-11-29T11:25:28+08:00",
+ "generated": "2026-11-29T11:27:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,13 +15,13 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "IG 影片第二批念稿完成",
-    "updated": "2026-11-29T11:24:52+08:00"
+    "task": "IG 第二批 6 支念稿",
+    "updated": "2026-11-29T11:25:23+08:00"
    },
    "qa-checker": {
-    "state": "done",
-    "task": "第2輪 13:90 14:83 15:84 16:84",
-    "updated": "2026-11-20T12:08:55+08:00"
+    "state": "working",
+    "task": "檢查腳本",
+    "updated": "2026-11-29T11:25:28+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-27T21:03:27+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：無新留言"
-   },
-   {
-    "time": "2026-11-28T10:32:31+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-11-28T10:32:58+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "暫停"
-   },
    {
     "time": "2026-11-28T11:03:40+08:00",
     "agent": "scriptwriter",
@@ -239,6 +221,24 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "IG 影片第二批念稿完成"
+   },
+   {
+    "time": "2026-11-29T11:25:23+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "IG 第二批 6 支念稿"
+   },
+   {
+    "time": "2026-11-29T11:25:24+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "AI Persona IG 第二批 6 支念稿品檢"
+   },
+   {
+    "time": "2026-11-29T11:25:28+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本"
    }
   ]
  },
