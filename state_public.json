@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T13:09:39+08:00",
- "generated": "2026-11-29T13:11:04+08:00",
+ "updated": "2026-11-29T13:12:55+08:00",
+ "generated": "2026-11-29T13:13:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "貼文、01/11 文案、念稿 18",
-    "updated": "2026-11-29T13:09:38+08:00"
+    "state": "done",
+    "task": "腳本完成",
+    "updated": "2026-11-29T13:12:55+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T11:17:25+08:00",
-    "agent": "researcher",
-    "state": "working",
-    "task": "企劃 IG 流量影片第二批"
-   },
    {
     "time": "2026-11-29T11:20:23+08:00",
     "agent": "researcher",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "done",
     "task": "… 自動回覆草稿"
+   },
+   {
+    "time": "2026-11-29T13:12:55+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
    }
   ]
  },
