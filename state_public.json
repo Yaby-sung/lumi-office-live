@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T21:04:32+08:00",
- "generated": "2026-11-28T21:05:04+08:00",
+ "updated": "2026-11-29T08:54:52+08:00",
+ "generated": "2026-11-29T08:55:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-23T13:20:24+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "IG 不露臉短影音 20 支題目與念稿",
-    "updated": "2026-11-28T11:07:16+08:00"
+    "state": "working",
+    "task": "IG 流量影片 6 支貼文文案",
+    "updated": "2026-11-29T08:54:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-26T08:33:55+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "官網 … 米娜戲劇格換滿版劇照（本機 commit，未推）"
-   },
    {
     "time": "2026-11-26T08:49:27+08:00",
     "agent": "web-deployer",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-11-29T08:54:52+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "IG 流量影片 6 支貼文文案"
    }
   ]
  },
