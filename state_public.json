@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T13:08:58+08:00",
- "generated": "2026-11-29T13:09:04+08:00",
+ "updated": "2026-11-29T13:09:39+08:00",
+ "generated": "2026-11-29T13:11:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "入門包使用說明完成",
-    "updated": "2026-11-29T13:08:58+08:00"
+    "state": "working",
+    "task": "貼文、01/11 文案、念稿 18",
+    "updated": "2026-11-29T13:09:38+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -49,9 +49,9 @@
     "updated": "2026-11-26T08:55:18+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "寫辦公室自動回覆草稿",
-    "updated": "2026-11-29T13:08:30+08:00"
+    "state": "done",
+    "task": "… 自動回覆草稿",
+    "updated": "2026-11-29T13:09:39+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T09:14:39+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本完成"
-   },
-   {
-    "time": "2026-11-29T09:15:01+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "IG 第二批錄音稿完成"
-   },
-   {
-    "time": "2026-11-29T11:17:08+08:00",
-    "agent": "researcher",
-    "state": "working",
-    "task": "AI Persona IG 第二批企劃：國外公式"
-   },
    {
     "time": "2026-11-29T11:17:25+08:00",
     "agent": "researcher",
@@ -239,6 +221,24 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "入門包使用說明完成"
+   },
+   {
+    "time": "2026-11-29T13:09:15+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "辦公室自動回覆草稿完成"
+   },
+   {
+    "time": "2026-11-29T13:09:38+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "貼文、01/11 文案、念稿 18"
+   },
+   {
+    "time": "2026-11-29T13:09:39+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "… 自動回覆草稿"
    }
   ]
  },
