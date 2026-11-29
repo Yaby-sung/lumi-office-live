@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:32:52+08:00",
- "generated": "2026-11-29T11:33:04+08:00",
+ "updated": "2026-11-29T12:24:50+08:00",
+ "generated": "2026-11-29T12:25:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "IG 第二批念稿定稿＋錄音稿",
-    "updated": "2026-11-29T11:32:52+08:00"
+    "task": "小鹿回覆修改完成",
+    "updated": "2026-11-29T12:24:50+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-28T13:04:19+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成（1 則草稿待確認）"
-   },
-   {
-    "time": "2026-11-28T21:02:12+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-11-28T21:03:08+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言草稿 Threads 2則"
-   },
    {
     "time": "2026-11-28T21:04:11+08:00",
     "agent": "customer-service",
@@ -239,6 +221,24 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "IG 第二批念稿定稿＋錄音稿"
+   },
+   {
+    "time": "2026-11-29T12:23:22+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "IG 第二批 04/03/20 依小鹿回覆修稿＋部落格補兩段"
+   },
+   {
+    "time": "2026-11-29T12:23:30+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "照小鹿回覆改念稿和部落格草稿"
+   },
+   {
+    "time": "2026-11-29T12:24:50+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "小鹿回覆修改完成"
    }
   ]
  },
