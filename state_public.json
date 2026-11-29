@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:29:25+08:00",
- "generated": "2026-11-29T11:31:04+08:00",
+ "updated": "2026-11-29T11:32:52+08:00",
+ "generated": "2026-11-29T11:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "照品檢意見改第二批念稿",
-    "updated": "2026-11-29T11:29:25+08:00"
+    "state": "done",
+    "task": "IG 第二批念稿定稿＋錄音稿",
+    "updated": "2026-11-29T11:32:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-28T13:03:15+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "回覆 Threads 留言草稿"
-   },
-   {
-    "time": "2026-11-28T13:04:02+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "回覆 Threads 留言草稿"
-   },
    {
     "time": "2026-11-28T13:04:19+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "照品檢意見改第二批念稿"
+   },
+   {
+    "time": "2026-11-29T11:32:23+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "第二批念稿品檢修改完成"
+   },
+   {
+    "time": "2026-11-29T11:32:52+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "IG 第二批念稿定稿＋錄音稿"
    }
   ]
  },
