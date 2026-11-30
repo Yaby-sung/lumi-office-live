@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:04:13+08:00",
- "generated": "2026-11-30T13:05:04+08:00",
+ "updated": "2026-11-30T14:14:01+08:00",
+ "generated": "2026-11-30T14:15:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網 … 彈窗改版：章節卡＋直式影片（本機 commit，未推）",
-    "updated": "2026-11-26T08:55:18+08:00"
+    "state": "working",
+    "task": "官網新文章本機預覽：一人AI辦公室",
+    "updated": "2026-11-30T14:14:01+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "作品彈窗章節卡＋直式影片版（預覽）",
-    "updated": "2026-11-26T08:55:56+08:00"
+    "state": "working",
+    "task": "部落格：一人AI辦公室 本機預覽",
+    "updated": "2026-11-30T14:13:30+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T12:24:50+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "小鹿回覆修改完成"
-   },
-   {
-    "time": "2026-11-29T12:25:15+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "第二批念稿與部落格依小鹿回覆修訂"
-   },
    {
     "time": "2026-11-29T13:02:51+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：無新留言"
+   },
+   {
+    "time": "2026-11-30T14:13:30+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "部落格：一人AI辦公室 本機預覽"
+   },
+   {
+    "time": "2026-11-30T14:14:01+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網新文章本機預覽：一人AI辦公室"
    }
   ]
  },
