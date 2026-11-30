@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T15:42:02+08:00",
- "generated": "2026-11-30T15:43:04+08:00",
+ "updated": "2026-11-30T15:44:27+08:00",
+ "generated": "2026-11-30T15:45:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網 SEO 技術修正＋頁尾 LINE CTA（本機）",
-    "updated": "2026-11-30T15:42:02+08:00"
+    "state": "working",
+    "task": "官網頁尾 CTA 三版（office／persona／learn）",
+    "updated": "2026-11-30T15:44:27+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T10:59:19+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "IG 第二批 6 支發文文案"
-   },
    {
     "time": "2026-11-30T10:59:23+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "done",
     "task": "官網 SEO 技術修正＋頁尾 LINE CTA（本機）"
+   },
+   {
+    "time": "2026-11-30T15:44:27+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網頁尾 CTA 三版（office／persona／learn）"
    }
   ]
  },
