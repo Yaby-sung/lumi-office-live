@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:01:08+08:00",
- "generated": "2026-11-30T11:03:04+08:00",
+ "updated": "2026-11-30T13:02:31+08:00",
+ "generated": "2026-11-30T13:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-11-26T08:55:18+08:00"
    },
    "customer-service": {
-    "state": "idle",
-    "task": "巡留言完成",
-    "updated": "2026-11-30T09:57:06+08:00"
+    "state": "working",
+    "task": "巡留言",
+    "updated": "2026-11-30T13:02:31+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T12:23:22+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "IG 第二批 04/03/20 依小鹿回覆修稿＋部落格補兩段"
-   },
    {
     "time": "2026-11-29T12:23:30+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "IG 第二批 6 支發文文案"
+   },
+   {
+    "time": "2026-11-30T13:02:31+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
    }
   ]
  },
