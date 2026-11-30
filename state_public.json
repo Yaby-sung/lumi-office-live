@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:57:06+08:00",
- "generated": "2026-11-30T09:59:01+08:00",
+ "updated": "2026-11-30T11:00:51+08:00",
+ "generated": "2026-11-30T11:01:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "貼文、01/11 文案、念稿 18",
-    "updated": "2026-11-29T13:13:24+08:00"
+    "task": "IG 第二批文案完成",
+    "updated": "2026-11-30T11:00:51+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -40,8 +40,8 @@
    },
    "editor": {
     "state": "done",
-    "task": "剪輯實測（無 ffmpeg 模擬）",
-    "updated": "2026-11-29T13:16:32+08:00"
+    "task": "IG 第二批 6 支成片",
+    "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T11:28:56+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 第二批6支 81-87 分"
-   },
-   {
-    "time": "2026-11-29T11:29:20+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "IG 第二批：照品檢必改修稿"
-   },
-   {
-    "time": "2026-11-29T11:29:25+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "照品檢意見改第二批念稿"
-   },
-   {
-    "time": "2026-11-29T11:32:23+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "第二批念稿品檢修改完成"
-   },
    {
     "time": "2026-11-29T11:32:52+08:00",
     "agent": "scriptwriter",
@@ -239,6 +215,30 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-11-30T10:59:18+08:00",
+    "agent": "editor",
+    "state": "done",
+    "task": "IG 第二批 6 支成片"
+   },
+   {
+    "time": "2026-11-30T10:59:19+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "IG 第二批 6 支發文文案"
+   },
+   {
+    "time": "2026-11-30T10:59:23+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫 IG 第二批文案"
+   },
+   {
+    "time": "2026-11-30T11:00:51+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "IG 第二批文案完成"
    }
   ]
  },
