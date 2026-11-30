@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:02:31+08:00",
- "generated": "2026-11-30T13:03:04+08:00",
+ "updated": "2026-11-30T13:04:13+08:00",
+ "generated": "2026-11-30T13:05:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-11-26T08:55:18+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "巡留言",
-    "updated": "2026-11-30T13:02:31+08:00"
+    "state": "idle",
+    "task": "巡留言：無新留言",
+    "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T12:23:30+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "照小鹿回覆改念稿和部落格草稿"
-   },
    {
     "time": "2026-11-29T12:24:50+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "working",
     "task": "巡留言"
+   },
+   {
+    "time": "2026-11-30T13:04:13+08:00",
+    "agent": "customer-service",
+    "state": "idle",
+    "task": "巡留言：無新留言"
    }
   ]
  },
