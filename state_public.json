@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T17:06:01+08:00",
- "generated": "2026-11-30T17:07:04+08:00",
+ "updated": "2026-11-30T17:08:17+08:00",
+ "generated": "2026-11-30T17:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網第四篇：先有人格再蓋辦公室（本機）",
-    "updated": "2026-11-30T17:04:05+08:00"
+    "state": "working",
+    "task": "官網舊文章補延伸閱讀連結",
+    "updated": "2026-11-30T17:08:17+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T14:14:01+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網新文章本機預覽：一人AI辦公室"
-   },
    {
     "time": "2026-11-30T14:17:14+08:00",
     "agent": "analyst",
@@ -239,6 +233,12 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "上線：先有人格，再蓋辦公室"
+   },
+   {
+    "time": "2026-11-30T17:08:17+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網舊文章補延伸閱讀連結"
    }
   ]
  },
