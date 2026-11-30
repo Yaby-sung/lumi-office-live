@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T17:00:07+08:00",
- "generated": "2026-11-30T17:01:04+08:00",
+ "updated": "2026-11-30T17:01:50+08:00",
+ "generated": "2026-11-30T17:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網頁尾 CTA 三版（本機）",
-    "updated": "2026-11-30T15:47:55+08:00"
+    "state": "working",
+    "task": "官網第四篇：先有人格再蓋辦公室",
+    "updated": "2026-11-30T17:01:50+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "上線：… 修正＋頁尾三版 CTA",
-    "updated": "2026-11-30T15:53:38+08:00"
+    "state": "working",
+    "task": "先有人格篇本機預覽",
+    "updated": "2026-11-30T17:01:21+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T11:01:08+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "IG 第二批 6 支發文文案"
-   },
-   {
-    "time": "2026-11-30T13:02:31+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-11-30T13:04:13+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "上線：… 修正＋頁尾三版 CTA"
+   },
+   {
+    "time": "2026-11-30T17:01:21+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "先有人格篇本機預覽"
+   },
+   {
+    "time": "2026-11-30T17:01:50+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網第四篇：先有人格再蓋辦公室"
    }
   ]
  },
