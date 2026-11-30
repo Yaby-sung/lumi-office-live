@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:30:26+08:00",
- "generated": "2026-11-30T14:31:04+08:00",
+ "updated": "2026-11-30T14:44:33+08:00",
+ "generated": "2026-11-30T14:45:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網新文章第二版：插畫與LINE領取區塊（本機）",
-    "updated": "2026-11-30T14:29:47+08:00"
+    "state": "working",
+    "task": "官網新文章第三版：四張插畫樣張",
+    "updated": "2026-11-30T14:43:22+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "部落格第二版預覽完成，等待確認",
-    "updated": "2026-11-30T14:30:26+08:00"
+    "state": "working",
+    "task": "部落格第三版：四張插畫樣張",
+    "updated": "2026-11-30T14:43:08+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T13:09:15+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "辦公室自動回覆草稿完成"
-   },
-   {
-    "time": "2026-11-29T13:09:38+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "貼文、01/11 文案、念稿 18"
-   },
    {
     "time": "2026-11-29T13:09:39+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "部落格第二版預覽完成，等待確認"
+   },
+   {
+    "time": "2026-11-30T14:43:08+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "部落格第三版：四張插畫樣張"
+   },
+   {
+    "time": "2026-11-30T14:43:22+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網新文章第三版：四張插畫樣張"
    }
   ]
  },
