@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:14:01+08:00",
- "generated": "2026-11-30T14:15:04+08:00",
+ "updated": "2026-11-30T14:17:41+08:00",
+ "generated": "2026-11-30T14:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "working",
+    "state": "done",
     "task": "官網新文章本機預覽：一人AI辦公室",
-    "updated": "2026-11-30T14:14:01+08:00"
+    "updated": "2026-11-30T14:17:14+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "部落格：一人AI辦公室 本機預覽",
-    "updated": "2026-11-30T14:13:30+08:00"
+    "state": "done",
+    "task": "部落格本機預覽完成，等待確認",
+    "updated": "2026-11-30T14:17:41+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T13:02:51+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-11-29T13:03:12+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：Chrome 沒連上"
-   },
    {
     "time": "2026-11-29T13:08:25+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "analyst",
     "state": "working",
     "task": "官網新文章本機預覽：一人AI辦公室"
+   },
+   {
+    "time": "2026-11-30T14:17:14+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "官網新文章本機預覽：一人AI辦公室"
+   },
+   {
+    "time": "2026-11-30T14:17:41+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "部落格本機預覽完成，等待確認"
    }
   ]
  },
