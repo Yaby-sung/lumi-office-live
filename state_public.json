@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:56:58+08:00",
- "generated": "2026-11-30T14:57:04+08:00",
+ "updated": "2026-11-30T14:58:55+08:00",
+ "generated": "2026-11-30T14:59:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "working",
-    "task": "官網新文章：放入三張內文插畫",
-    "updated": "2026-11-30T14:56:58+08:00"
+    "state": "done",
+    "task": "官網新文章：三張內文插畫已放入（本機）",
+    "updated": "2026-11-30T14:57:49+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T13:13:24+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "貼文、01/11 文案、念稿 18"
-   },
    {
     "time": "2026-11-29T13:16:32+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "working",
     "task": "官網新文章：放入三張內文插畫"
+   },
+   {
+    "time": "2026-11-30T14:57:49+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "官網新文章：三張內文插畫已放入（本機）"
    }
   ]
  },
