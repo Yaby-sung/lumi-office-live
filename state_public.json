@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T15:33:57+08:00",
- "generated": "2026-11-30T15:35:04+08:00",
+ "updated": "2026-11-30T15:36:43+08:00",
+ "generated": "2026-11-30T15:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-11-30T10:59:18+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網兩篇 AI Persona 文章：本機建置與截圖完成",
-    "updated": "2026-11-30T15:29:32+08:00"
+    "state": "working",
+    "task": "官網 SEO 技術修正（A 段）",
+    "updated": "2026-11-30T15:36:43+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "上線：AI Persona 是什麼、跟市面上的差別",
-    "updated": "2026-11-30T15:33:57+08:00"
+    "state": "working",
+    "task": "官網 … 技術修正",
+    "updated": "2026-11-30T15:36:26+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T09:54:47+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-11-30T09:57:06+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言完成"
-   },
    {
     "time": "2026-11-30T10:59:18+08:00",
     "agent": "editor",
@@ -239,6 +227,18 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "上線：AI Persona 是什麼、跟市面上的差別"
+   },
+   {
+    "time": "2026-11-30T15:36:26+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "官網 … 技術修正"
+   },
+   {
+    "time": "2026-11-30T15:36:43+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網 SEO 技術修正（A 段）"
    }
   ]
  },
