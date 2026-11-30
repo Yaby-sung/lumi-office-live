@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T17:04:05+08:00",
- "generated": "2026-11-30T17:05:04+08:00",
+ "updated": "2026-11-30T17:06:01+08:00",
+ "generated": "2026-11-30T17:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -54,18 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "先有人格篇本機預覽",
-    "updated": "2026-11-30T17:01:21+08:00"
+    "state": "done",
+    "task": "上線：先有人格，再蓋辦公室",
+    "updated": "2026-11-30T17:06:01+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T14:13:30+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "部落格：一人AI辦公室 本機預覽"
-   },
    {
     "time": "2026-11-30T14:14:01+08:00",
     "agent": "analyst",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "done",
     "task": "官網第四篇：先有人格再蓋辦公室（本機）"
+   },
+   {
+    "time": "2026-11-30T17:06:01+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "上線：先有人格，再蓋辦公室"
    }
   ]
  },
