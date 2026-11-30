@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T15:29:32+08:00",
- "generated": "2026-11-30T15:31:04+08:00",
+ "updated": "2026-11-30T15:33:57+08:00",
+ "generated": "2026-11-30T15:35:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -54,18 +54,12 @@
     "updated": "2026-11-30T13:04:13+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "AI Persona 兩篇文章本機預覽",
-    "updated": "2026-11-30T15:25:43+08:00"
+    "state": "done",
+    "task": "上線：AI Persona 是什麼、跟市面上的差別",
+    "updated": "2026-11-30T15:33:57+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-11-29T21:03:16+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：Chrome 沒連上"
-   },
    {
     "time": "2026-11-30T09:54:47+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "done",
     "task": "官網兩篇 AI Persona 文章：本機建置與截圖完成"
+   },
+   {
+    "time": "2026-11-30T15:33:57+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "上線：AI Persona 是什麼、跟市面上的差別"
    }
   ]
  },
