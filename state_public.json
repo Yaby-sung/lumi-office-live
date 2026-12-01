@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T10:35:21+08:00",
- "generated": "2026-12-01T10:37:05+08:00",
+ "updated": "2026-12-01T11:03:09+08:00",
+ "generated": "2026-12-01T11:05:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "錄影腳本 v4：觀念段縮短",
-    "updated": "2026-12-01T10:35:21+08:00"
+    "state": "working",
+    "task": "錄影腳本 v5",
+    "updated": "2026-12-01T11:03:09+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T15:53:38+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "上線：… 修正＋頁尾三版 CTA"
-   },
-   {
-    "time": "2026-11-30T17:01:21+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "先有人格篇本機預覽"
-   },
    {
     "time": "2026-11-30T17:01:50+08:00",
     "agent": "analyst",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "錄影腳本 v4：觀念段縮短"
+   },
+   {
+    "time": "2026-12-01T11:03:06+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "錄影腳本 v5：第1～5步改Claude對話"
+   },
+   {
+    "time": "2026-12-01T11:03:09+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "錄影腳本 v5"
    }
   ]
  },
