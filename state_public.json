@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T09:28:26+08:00",
- "generated": "2026-12-01T09:29:04+08:00",
+ "updated": "2026-12-01T09:32:30+08:00",
+ "generated": "2026-12-01T09:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "IG 第二批 6 支發文文案",
-    "updated": "2026-11-30T11:01:08+08:00"
+    "state": "working",
+    "task": "線上課錄影腳本",
+    "updated": "2026-12-01T09:32:30+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T15:25:43+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "AI Persona 兩篇文章本機預覽"
-   },
-   {
-    "time": "2026-11-30T15:25:57+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網兩篇：AI Persona 是什麼／跟市面上的差別"
-   },
    {
     "time": "2026-11-30T15:29:32+08:00",
     "agent": "analyst",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成：3 則草稿待確認"
+   },
+   {
+    "time": "2026-12-01T09:32:04+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課錄影腳本（操作＋教學台詞）"
+   },
+   {
+    "time": "2026-12-01T09:32:30+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課錄影腳本"
    }
   ]
  },
