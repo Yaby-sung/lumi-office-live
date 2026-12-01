@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T10:07:13+08:00",
- "generated": "2026-12-01T10:09:04+08:00",
+ "updated": "2026-12-01T10:14:49+08:00",
+ "generated": "2026-12-01T10:15:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "線上課錄影腳本 v2",
-    "updated": "2026-12-01T10:07:13+08:00"
+    "state": "working",
+    "task": "錄影腳本 v3：口播＋AI 短劇",
+    "updated": "2026-12-01T10:14:49+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T15:36:43+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網 SEO 技術修正（A 段）"
-   },
    {
     "time": "2026-11-30T15:42:02+08:00",
     "agent": "analyst",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "線上課錄影腳本 v2"
+   },
+   {
+    "time": "2026-12-01T10:14:49+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "錄影腳本 v3：口播＋AI 短劇"
    }
   ]
  },
