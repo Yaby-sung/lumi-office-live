@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:04:54+08:00",
- "generated": "2026-12-01T13:05:05+08:00",
+ "updated": "2026-12-01T13:54:08+08:00",
+ "generated": "2026-12-01T13:55:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -39,9 +39,9 @@
     "updated": "2026-11-21T13:37:42+08:00"
    },
    "editor": {
-    "state": "done",
-    "task": "IG 第二批 6 支成片",
-    "updated": "2026-11-30T10:59:18+08:00"
+    "state": "working",
+    "task": "動態故事書串接計畫",
+    "updated": "2026-12-01T13:54:08+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T19:11:11+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "官網上架：九人示範作品、使用流程兩篇文章"
-   },
-   {
-    "time": "2026-11-30T19:11:29+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網上架：九人作品、使用流程兩篇（本機建置）"
-   },
    {
     "time": "2026-11-30T19:15:34+08:00",
     "agent": "analyst",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成（2 則草稿待確認）"
+   },
+   {
+    "time": "2026-12-01T13:53:42+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "官網作品展間：動態故事書串接計畫"
+   },
+   {
+    "time": "2026-12-01T13:54:08+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "動態故事書串接計畫"
    }
   ]
  },
