@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T19:58:32+08:00",
- "generated": "2026-12-01T19:59:04+08:00",
+ "updated": "2026-12-01T21:02:33+08:00",
+ "generated": "2026-12-01T21:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-01T19:36:45+08:00"
    },
    "customer-service": {
-    "state": "done",
-    "task": "巡留言完成（2 則草稿待確認）",
-    "updated": "2026-12-01T13:04:54+08:00"
+    "state": "working",
+    "task": "巡留言",
+    "updated": "2026-12-01T21:02:33+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T16:11:18+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "動態故事書A版剪輯完成"
-   },
    {
     "time": "2026-12-01T16:11:41+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "作品展間 12/01 六件已上線"
+   },
+   {
+    "time": "2026-12-01T21:02:33+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
    }
   ]
  },
