@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T09:32:30+08:00",
- "generated": "2026-12-01T09:33:04+08:00",
+ "updated": "2026-12-01T09:37:51+08:00",
+ "generated": "2026-12-01T09:39:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-11-29T11:20:52+08:00"
    },
    "scriptwriter": {
-    "state": "working",
+    "state": "done",
     "task": "線上課錄影腳本",
-    "updated": "2026-12-01T09:32:30+08:00"
+    "updated": "2026-12-01T09:37:51+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-11-30T15:29:32+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "官網兩篇 AI Persona 文章：本機建置與截圖完成"
-   },
    {
     "time": "2026-11-30T15:33:57+08:00",
     "agent": "web-deployer",
@@ -238,6 +232,12 @@
     "time": "2026-12-01T09:32:30+08:00",
     "agent": "scriptwriter",
     "state": "working",
+    "task": "線上課錄影腳本"
+   },
+   {
+    "time": "2026-12-01T09:37:51+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
     "task": "線上課錄影腳本"
    }
   ]
