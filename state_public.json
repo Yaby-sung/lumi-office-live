@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T21:05:01+08:00",
- "generated": "2026-12-01T21:05:04+08:00",
+ "updated": "2026-12-01T22:29:17+08:00",
+ "generated": "2026-12-01T22:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-11-29T14:54:36+08:00"
    },
    "voice-actor": {
-    "state": "idle",
-    "task": "",
-    "updated": "2026-10-30T11:55:29+08:00"
+    "state": "done",
+    "task": "test tts",
+    "updated": "2026-12-01T22:29:17+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T16:17:22+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "故事書改順序版完成，等字幕稿確認"
-   },
-   {
-    "time": "2026-12-01T16:18:09+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "故事書中英字幕樣張"
-   },
    {
     "time": "2026-12-01T16:19:22+08:00",
     "agent": "editor",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-12-01T22:29:07+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-01T22:29:17+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
    }
   ]
  },
