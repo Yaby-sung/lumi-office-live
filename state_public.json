@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:51:17+08:00",
- "generated": "2026-12-02T11:53:04+08:00",
+ "updated": "2026-12-02T11:56:45+08:00",
+ "generated": "2026-12-02T11:57:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -54,18 +54,12 @@
     "updated": "2026-12-02T09:03:27+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "頁尾改版取消（只要改 Services 文字）",
-    "updated": "2026-12-02T03:27:26+08:00"
+    "state": "working",
+    "task": "官網工作坊改 12 月場次（預覽）",
+    "updated": "2026-12-02T11:56:45+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:28:22+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本完成"
-   },
    {
     "time": "2026-12-02T11:28:46+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "voice-actor",
     "state": "done",
     "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:56:45+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "官網工作坊改 12 月場次（預覽）"
    }
   ]
  },
