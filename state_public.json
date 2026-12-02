@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:23:05+08:00",
- "generated": "2026-12-02T18:25:04+08:00",
+ "updated": "2026-12-02T18:28:23+08:00",
+ "generated": "2026-12-02T18:29:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "招生短影片 12 支 Threads 版",
-    "updated": "2026-12-02T17:29:11+08:00"
+    "task": "工作坊訂閱說明文案完成",
+    "updated": "2026-12-02T18:28:23+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:18:30+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本 第2輪"
-   },
-   {
-    "time": "2026-12-02T17:19:28+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 88 分"
-   },
-   {
-    "time": "2026-12-02T17:20:04+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本小改完成"
-   },
    {
     "time": "2026-12-02T17:25:08+08:00",
     "agent": "storyboarder",
@@ -239,6 +221,24 @@
     "agent": "analyst",
     "state": "done",
     "task": "官網工作坊常見問題修改（本機預覽）"
+   },
+   {
+    "time": "2026-12-02T18:27:42+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "官網工作坊訂閱說法改寫（給消費者看）"
+   },
+   {
+    "time": "2026-12-02T18:27:44+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫工作坊訂閱說明文案"
+   },
+   {
+    "time": "2026-12-02T18:28:23+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "工作坊訂閱說明文案完成"
    }
   ]
  },
