@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:51:55+08:00",
- "generated": "2026-12-02T14:53:04+08:00",
+ "updated": "2026-12-02T14:53:27+08:00",
+ "generated": "2026-12-02T14:55:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -35,8 +35,8 @@
    },
    "generator": {
     "state": "done",
-    "task": "talk",
-    "updated": "2026-12-02T14:51:55+08:00"
+    "task": "米娜口播 8 段對嘴完成（576x1024）",
+    "updated": "2026-12-02T14:53:27+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T12:00:43+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "米娜聲音少氣音試聽比較"
-   },
    {
     "time": "2026-12-02T12:05:55+08:00",
     "agent": "analyst",
@@ -239,6 +233,12 @@
     "agent": "generator",
     "state": "done",
     "task": "talk"
+   },
+   {
+    "time": "2026-12-02T14:53:27+08:00",
+    "agent": "generator",
+    "state": "done",
+    "task": "米娜口播 8 段對嘴完成（576x1024）"
    }
   ]
  },
