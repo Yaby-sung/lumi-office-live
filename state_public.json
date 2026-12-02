@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:50:36+08:00",
- "generated": "2026-12-02T11:51:04+08:00",
+ "updated": "2026-12-02T11:51:17+08:00",
+ "generated": "2026-12-02T11:53:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-02T11:48:02+08:00"
    },
    "voice-actor": {
-    "state": "working",
+    "state": "done",
     "task": "tts",
-    "updated": "2026-12-02T11:50:36+08:00"
+    "updated": "2026-12-02T11:51:17+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:24:43+08:00",
-    "agent": "researcher",
-    "state": "done",
-    "task": "米娜代言口播 3 題"
-   },
-   {
-    "time": "2026-12-02T11:27:06+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "米娜代言口播：我是 AI 我其實在猜"
-   },
-   {
-    "time": "2026-12-02T11:27:22+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫腳本"
-   },
    {
     "time": "2026-12-02T11:28:22+08:00",
     "agent": "scriptwriter",
@@ -238,6 +220,24 @@
     "time": "2026-12-02T11:50:36+08:00",
     "agent": "voice-actor",
     "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:51:12+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:51:12+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:51:17+08:00",
+    "agent": "voice-actor",
+    "state": "done",
     "task": "tts"
    }
   ]
