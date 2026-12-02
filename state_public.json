@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:30:54+08:00",
- "generated": "2026-12-02T17:39:04+08:00",
+ "updated": "2026-12-02T17:40:49+08:00",
+ "generated": "2026-12-02T17:41:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-02T17:30:12+08:00"
    },
    "voice-actor": {
-    "state": "working",
-    "task": "配音 ap3 題目3",
-    "updated": "2026-12-02T17:30:54+08:00"
+    "state": "done",
+    "task": "米娜招生口播2 配音完成（15 段，28.6 秒）",
+    "updated": "2026-12-02T17:40:49+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:16:13+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本完成"
-   },
    {
     "time": "2026-12-02T17:16:18+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "voice-actor",
     "state": "working",
     "task": "配音 ap3 題目3"
+   },
+   {
+    "time": "2026-12-02T17:40:49+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "米娜招生口播2 配音完成（15 段，28.6 秒）"
    }
   ]
  },
