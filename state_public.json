@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:56:45+08:00",
- "generated": "2026-12-02T11:57:04+08:00",
+ "updated": "2026-12-02T11:57:22+08:00",
+ "generated": "2026-12-02T11:59:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -31,7 +31,7 @@
    "voice-actor": {
     "state": "done",
     "task": "tts",
-    "updated": "2026-12-02T11:51:17+08:00"
+    "updated": "2026-12-02T11:57:22+08:00"
    },
    "generator": {
     "state": "done",
@@ -45,8 +45,8 @@
    },
    "analyst": {
     "state": "working",
-    "task": "官網頁尾重新設計樣張 …",
-    "updated": "2026-12-02T03:26:53+08:00"
+    "task": "官網工作坊改12月場次（本機預覽）",
+    "updated": "2026-12-02T11:57:07+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,48 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:28:46+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "米娜代言口播稿"
-   },
-   {
-    "time": "2026-12-02T11:28:46+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "米娜代言口播稿品檢"
-   },
-   {
-    "time": "2026-12-02T11:28:50+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本"
-   },
-   {
-    "time": "2026-12-02T11:30:15+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 78 分"
-   },
-   {
-    "time": "2026-12-02T11:30:34+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "第1輪 78 分退回"
-   },
-   {
-    "time": "2026-12-02T11:30:34+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "米娜口播稿第2輪修改"
-   },
-   {
-    "time": "2026-12-02T11:30:38+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "腳本第2版"
-   },
    {
     "time": "2026-12-02T11:31:53+08:00",
     "agent": "scriptwriter",
@@ -239,6 +197,48 @@
     "agent": "web-deployer",
     "state": "working",
     "task": "官網工作坊改 12 月場次（預覽）"
+   },
+   {
+    "time": "2026-12-02T11:57:06+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:57:07+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網工作坊改12月場次（本機預覽）"
+   },
+   {
+    "time": "2026-12-02T11:57:11+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:57:11+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:57:16+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:57:17+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:57:22+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
    }
   ]
  },
