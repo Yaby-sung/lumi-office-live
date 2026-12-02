@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:25:22+08:00",
- "generated": "2026-12-02T12:27:04+08:00",
+ "updated": "2026-12-02T12:30:55+08:00",
+ "generated": "2026-12-02T12:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-02T12:25:22+08:00"
    },
    "generator": {
-    "state": "done",
-    "task": "天下長片新圖候選（ComfyUI 4 題）",
-    "updated": "2026-11-21T13:37:42+08:00"
+    "state": "working",
+    "task": "talk",
+    "updated": "2026-12-02T12:30:55+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:49:55+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T11:50:36+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:50:36+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "voice-actor",
     "state": "done",
     "task": "米娜 E 版配音 8 段"
+   },
+   {
+    "time": "2026-12-02T12:30:39+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "米娜口播第 1 段對嘴測試"
+   },
+   {
+    "time": "2026-12-02T12:30:55+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "talk"
    }
   ]
  },
@@ -275,7 +275,7 @@
     {
      "key": "clips",
      "label": "生成",
-     "done": false
+     "done": true
     },
     {
      "key": "picks",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 5,
+   "done": 6,
    "total": 8,
-   "next": "生成",
-   "waiting": "等待試聽語音",
+   "next": "挑片",
+   "waiting": "等待挑選片段",
    "finished": false
   },
   {
