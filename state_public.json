@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:40:31+08:00",
- "generated": "2026-12-02T12:41:04+08:00",
+ "updated": "2026-12-02T12:41:48+08:00",
+ "generated": "2026-12-02T12:43:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -35,8 +35,8 @@
    },
    "generator": {
     "state": "done",
-    "task": "talk",
-    "updated": "2026-12-02T12:40:31+08:00"
+    "task": "第 1 段對嘴測試",
+    "updated": "2026-12-02T12:41:48+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:51:12+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:51:17+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "generator",
     "state": "done",
     "task": "talk"
+   },
+   {
+    "time": "2026-12-02T12:41:48+08:00",
+    "agent": "generator",
+    "state": "done",
+    "task": "第 1 段對嘴測試"
    }
   ]
  },
