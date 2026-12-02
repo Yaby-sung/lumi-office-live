@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:30:38+08:00",
- "generated": "2026-12-02T11:31:04+08:00",
+ "updated": "2026-12-02T11:32:21+08:00",
+ "generated": "2026-12-02T11:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "腳本第2版",
-    "updated": "2026-12-02T11:30:38+08:00"
+    "state": "done",
+    "task": "米娜口播稿第2版",
+    "updated": "2026-12-02T11:32:17+08:00"
    },
    "qa-checker": {
-    "state": "done",
-    "task": "第1輪 78 分退回",
-    "updated": "2026-12-02T11:30:34+08:00"
+    "state": "working",
+    "task": "檢查腳本 第2輪",
+    "updated": "2026-12-02T11:32:21+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T19:58:32+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "作品展間 12/01 六件已上線"
-   },
-   {
-    "time": "2026-12-01T21:02:33+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-01T21:03:39+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "AI Persona 21:00 巡留言回覆草稿"
-   },
-   {
-    "time": "2026-12-01T21:04:39+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "AI Persona 21:00 巡留言回覆草稿"
-   },
    {
     "time": "2026-12-01T21:05:01+08:00",
     "agent": "customer-service",
@@ -239,6 +215,30 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "腳本第2版"
+   },
+   {
+    "time": "2026-12-02T11:31:53+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本第2版完成"
+   },
+   {
+    "time": "2026-12-02T11:32:17+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "米娜口播稿第2版"
+   },
+   {
+    "time": "2026-12-02T11:32:17+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "米娜口播稿第2輪品檢"
+   },
+   {
+    "time": "2026-12-02T11:32:21+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本 第2輪"
    }
   ]
  },
