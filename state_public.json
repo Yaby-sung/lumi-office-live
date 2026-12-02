@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:18:51+08:00",
- "generated": "2026-12-02T12:19:04+08:00",
+ "updated": "2026-12-02T12:20:54+08:00",
+ "generated": "2026-12-02T12:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-02T11:48:02+08:00"
    },
    "voice-actor": {
-    "state": "working",
+    "state": "done",
     "task": "tts",
-    "updated": "2026-12-02T12:18:51+08:00"
+    "updated": "2026-12-02T12:20:54+08:00"
    },
    "generator": {
     "state": "done",
@@ -44,9 +44,9 @@
     "updated": "2026-12-01T19:12:01+08:00"
    },
    "analyst": {
-    "state": "working",
+    "state": "done",
     "task": "官網12月工作坊：報名改回表單",
-    "updated": "2026-12-02T12:16:23+08:00"
+    "updated": "2026-12-02T12:19:35+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:48:02+08:00",
-    "agent": "storyboarder",
-    "state": "done",
-    "task": "分鏡完成"
-   },
-   {
-    "time": "2026-12-02T11:48:39+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "米娜代言口播配音 8 段"
-   },
    {
     "time": "2026-12-02T11:49:05+08:00",
     "agent": "voice-actor",
@@ -238,6 +226,18 @@
     "time": "2026-12-02T12:18:51+08:00",
     "agent": "voice-actor",
     "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T12:19:35+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "官網12月工作坊：報名改回表單"
+   },
+   {
+    "time": "2026-12-02T12:20:54+08:00",
+    "agent": "voice-actor",
+    "state": "done",
     "task": "tts"
    }
   ]
