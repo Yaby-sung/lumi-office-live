@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:10:43+08:00",
- "generated": "2026-12-02T11:11:04+08:00",
+ "updated": "2026-12-02T11:24:43+08:00",
+ "generated": "2026-12-02T11:25:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -10,8 +10,8 @@
    },
    "researcher": {
     "state": "done",
-    "task": "研究完成",
-    "updated": "2026-12-02T11:10:43+08:00"
+    "task": "米娜代言口播 3 題",
+    "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T18:43:04+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "AI 影片集錦 B 版完成，等待看"
-   },
    {
     "time": "2026-12-01T18:51:42+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "researcher",
     "state": "done",
     "task": "研究完成"
+   },
+   {
+    "time": "2026-12-02T11:24:43+08:00",
+    "agent": "researcher",
+    "state": "done",
+    "task": "米娜代言口播 3 題"
    }
   ]
  },
