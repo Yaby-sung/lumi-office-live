@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T16:28:45+08:00",
- "generated": "2026-12-02T16:29:04+08:00",
+ "updated": "2026-12-02T17:00:03+08:00",
+ "generated": "2026-12-02T17:01:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "米娜口播定稿",
-    "updated": "2026-12-02T11:46:52+08:00"
+    "state": "working",
+    "task": "寫貼文文案",
+    "updated": "2026-12-02T16:59:49+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -40,8 +40,8 @@
    },
    "editor": {
     "state": "done",
-    "task": "米娜口播成片完成",
-    "updated": "2026-12-02T16:28:45+08:00"
+    "task": "米娜口播成片定稿（說這支過）",
+    "updated": "2026-12-02T17:00:03+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,36 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T12:18:51+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T12:18:51+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T12:19:35+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "官網12月工作坊：報名改回表單"
-   },
-   {
-    "time": "2026-12-02T12:20:54+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T12:24:31+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "E版配音完成"
-   },
    {
     "time": "2026-12-02T12:25:22+08:00",
     "agent": "voice-actor",
@@ -239,6 +209,36 @@
     "agent": "editor",
     "state": "done",
     "task": "米娜口播成片完成"
+   },
+   {
+    "time": "2026-12-02T16:59:26+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "米娜口播：蓋 24 秒抬手、重排留言卡字體"
+   },
+   {
+    "time": "2026-12-02T16:59:26+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "米娜口播：各社群平台貼文文案"
+   },
+   {
+    "time": "2026-12-02T16:59:49+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫貼文文案"
+   },
+   {
+    "time": "2026-12-02T16:59:50+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "米娜口播修改：手指糊、留言卡"
+   },
+   {
+    "time": "2026-12-02T17:00:03+08:00",
+    "agent": "editor",
+    "state": "done",
+    "task": "米娜口播成片定稿（說這支過）"
    }
   ]
  },
