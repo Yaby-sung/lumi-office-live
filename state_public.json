@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:41:48+08:00",
- "generated": "2026-12-02T12:43:04+08:00",
+ "updated": "2026-12-02T12:44:43+08:00",
+ "generated": "2026-12-02T12:45:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -24,9 +24,9 @@
     "updated": "2026-12-02T11:33:27+08:00"
    },
    "storyboarder": {
-    "state": "done",
-    "task": "分鏡完成",
-    "updated": "2026-12-02T11:48:02+08:00"
+    "state": "working",
+    "task": "改口播分鏡表情",
+    "updated": "2026-12-02T12:44:43+08:00"
    },
    "voice-actor": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:51:17+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T11:56:45+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "官網工作坊改 12 月場次（預覽）"
-   },
    {
     "time": "2026-12-02T11:57:06+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "generator",
     "state": "done",
     "task": "第 1 段對嘴測試"
+   },
+   {
+    "time": "2026-12-02T12:44:24+08:00",
+    "agent": "storyboarder",
+    "state": "working",
+    "task": "依台詞重寫表情提示"
+   },
+   {
+    "time": "2026-12-02T12:44:43+08:00",
+    "agent": "storyboarder",
+    "state": "working",
+    "task": "改口播分鏡表情"
    }
   ]
  },
