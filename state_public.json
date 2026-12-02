@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:16:49+08:00",
- "generated": "2026-12-02T12:17:04+08:00",
+ "updated": "2026-12-02T12:18:51+08:00",
+ "generated": "2026-12-02T12:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -31,7 +31,7 @@
    "voice-actor": {
     "state": "working",
     "task": "tts",
-    "updated": "2026-12-02T12:16:49+08:00"
+    "updated": "2026-12-02T12:18:51+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:46:52+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "米娜代言口播語音分段"
-   },
-   {
-    "time": "2026-12-02T11:47:06+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "寫分鏡"
-   },
    {
     "time": "2026-12-02T11:48:02+08:00",
     "agent": "storyboarder",
@@ -236,6 +224,18 @@
    },
    {
     "time": "2026-12-02T12:16:49+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T12:18:51+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T12:18:51+08:00",
     "agent": "voice-actor",
     "state": "working",
     "task": "tts"
