@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:30:50+08:00",
- "generated": "2026-12-02T18:31:04+08:00",
+ "updated": "2026-12-02T18:33:57+08:00",
+ "generated": "2026-12-02T18:35:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-02T17:00:03+08:00"
    },
    "analyst": {
-    "state": "working",
-    "task": "官網工作坊訂閱說法套建議版（本機預覽）",
-    "updated": "2026-12-02T18:30:50+08:00"
+    "state": "done",
+    "task": "官網工作坊訂閱說法＋部落格分類篩選（本機預覽）",
+    "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:25:23+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "寫分鏡"
-   },
    {
     "time": "2026-12-02T17:25:24+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "working",
     "task": "官網工作坊訂閱說法套建議版（本機預覽）"
+   },
+   {
+    "time": "2026-12-02T18:33:57+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "官網工作坊訂閱說法＋部落格分類篩選（本機預覽）"
    }
   ]
  },
