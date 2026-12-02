@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:28:50+08:00",
- "generated": "2026-12-02T11:29:04+08:00",
+ "updated": "2026-12-02T11:30:38+08:00",
+ "generated": "2026-12-02T11:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "米娜代言口播稿",
-    "updated": "2026-12-02T11:28:46+08:00"
+    "state": "working",
+    "task": "腳本第2版",
+    "updated": "2026-12-02T11:30:38+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "檢查腳本",
-    "updated": "2026-12-02T11:28:50+08:00"
+    "state": "done",
+    "task": "第1輪 78 分退回",
+    "updated": "2026-12-02T11:30:34+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T19:16:34+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "官網作品展間改版（本機，先截圖送交）"
-   },
-   {
-    "time": "2026-12-01T19:16:38+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網作品展間 … 本機製作"
-   },
-   {
-    "time": "2026-12-01T19:36:45+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "官網作品展間 … 本機完成，待看截圖"
-   },
-   {
-    "time": "2026-12-01T19:37:21+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "作品展間本機完成，等待看截圖"
-   },
    {
     "time": "2026-12-01T19:58:32+08:00",
     "agent": "web-deployer",
@@ -239,6 +215,30 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "檢查腳本"
+   },
+   {
+    "time": "2026-12-02T11:30:15+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "品檢 78 分"
+   },
+   {
+    "time": "2026-12-02T11:30:34+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "第1輪 78 分退回"
+   },
+   {
+    "time": "2026-12-02T11:30:34+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "米娜口播稿第2輪修改"
+   },
+   {
+    "time": "2026-12-02T11:30:38+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "腳本第2版"
    }
   ]
  },
@@ -260,7 +260,7 @@
     {
      "key": "qa",
      "label": "品檢",
-     "done": false
+     "done": true
     },
     {
      "key": "board",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 2,
+   "done": 3,
    "total": 8,
-   "next": "品檢",
-   "waiting": null,
+   "next": "分鏡",
+   "waiting": "等待確認腳本",
    "finished": false
   },
   {
