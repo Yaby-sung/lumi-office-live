@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T21:05:30+08:00",
- "generated": "2026-12-02T21:07:04+08:00",
+ "updated": "2026-12-02T22:22:46+08:00",
+ "generated": "2026-12-02T22:23:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-02T17:46:40+08:00"
    },
    "generator": {
-    "state": "working",
-    "task": "talk 米娜招生口播 2、3（30 段排隊）",
-    "updated": "2026-12-02T18:08:38+08:00"
+    "state": "done",
+    "task": "talk",
+    "updated": "2026-12-02T22:22:46+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:27:05+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "Threads 文案 12 支"
-   },
    {
     "time": "2026-12-02T17:27:07+08:00",
     "agent": "storyboarder",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成（2則草稿待確認）"
+   },
+   {
+    "time": "2026-12-02T22:22:46+08:00",
+    "agent": "generator",
+    "state": "done",
+    "task": "talk"
    }
   ]
  },
