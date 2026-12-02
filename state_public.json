@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:18:30+08:00",
- "generated": "2026-12-02T17:19:04+08:00",
+ "updated": "2026-12-02T17:20:04+08:00",
+ "generated": "2026-12-02T17:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,13 +15,13 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "腳本完成",
-    "updated": "2026-12-02T17:18:20+08:00"
+    "task": "腳本小改完成",
+    "updated": "2026-12-02T17:20:04+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "檢查腳本 第2輪",
-    "updated": "2026-12-02T17:18:30+08:00"
+    "state": "done",
+    "task": "品檢 88 分",
+    "updated": "2026-12-02T17:19:28+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T15:14:19+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "分鏡樣張完成"
-   },
-   {
-    "time": "2026-12-02T15:14:50+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "米娜口播分鏡樣張完成，等待確認"
-   },
    {
     "time": "2026-12-02T15:32:56+08:00",
     "agent": "editor",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "檢查腳本 第2輪"
+   },
+   {
+    "time": "2026-12-02T17:19:28+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "品檢 88 分"
+   },
+   {
+    "time": "2026-12-02T17:20:04+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本小改完成"
    }
   ]
  },
