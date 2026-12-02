@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T21:04:31+08:00",
- "generated": "2026-12-02T21:05:04+08:00",
+ "updated": "2026-12-02T21:05:30+08:00",
+ "generated": "2026-12-02T21:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "Threads 海巡回覆 2 則草稿",
-    "updated": "2026-12-02T21:04:31+08:00"
+    "state": "done",
+    "task": "巡留言完成（2則草稿待確認）",
+    "updated": "2026-12-02T21:05:30+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:26:49+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "招生短影片 12 支 Threads 版文案"
-   },
-   {
-    "time": "2026-12-02T17:27:04+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本 第3輪"
-   },
    {
     "time": "2026-12-02T17:27:05+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "working",
     "task": "Threads 海巡回覆 2 則草稿"
+   },
+   {
+    "time": "2026-12-02T21:05:12+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "Threads 海巡回覆 2 則草稿"
+   },
+   {
+    "time": "2026-12-02T21:05:30+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "巡留言完成（2則草稿待確認）"
    }
   ]
  },
