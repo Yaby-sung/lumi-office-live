@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:24:31+08:00",
- "generated": "2026-12-02T12:25:04+08:00",
+ "updated": "2026-12-02T12:25:22+08:00",
+ "generated": "2026-12-02T12:27:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -30,8 +30,8 @@
    },
    "voice-actor": {
     "state": "done",
-    "task": "E版配音完成",
-    "updated": "2026-12-02T12:24:31+08:00"
+    "task": "米娜 E 版配音 8 段",
+    "updated": "2026-12-02T12:25:22+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:49:41+08:00",
-    "agent": "voice-actor",
-    "state": "error",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:49:55+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "voice-actor",
     "state": "done",
     "task": "E版配音完成"
+   },
+   {
+    "time": "2026-12-02T12:25:22+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "米娜 E 版配音 8 段"
    }
   ]
  },
