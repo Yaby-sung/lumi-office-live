@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:57:22+08:00",
- "generated": "2026-12-02T11:59:04+08:00",
+ "updated": "2026-12-02T12:00:43+08:00",
+ "generated": "2026-12-02T12:01:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-02T11:48:02+08:00"
    },
    "voice-actor": {
-    "state": "done",
-    "task": "tts",
-    "updated": "2026-12-02T11:57:22+08:00"
+    "state": "working",
+    "task": "米娜聲音少氣音試聽比較",
+    "updated": "2026-12-02T12:00:43+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:31:53+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本第2版完成"
-   },
-   {
-    "time": "2026-12-02T11:32:17+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "米娜口播稿第2版"
-   },
    {
     "time": "2026-12-02T11:32:17+08:00",
     "agent": "qa-checker",
@@ -239,6 +227,18 @@
     "agent": "voice-actor",
     "state": "done",
     "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:59:22+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "米娜配音 8 段"
+   },
+   {
+    "time": "2026-12-02T12:00:43+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "米娜聲音少氣音試聽比較"
    }
   ]
  },
