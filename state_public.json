@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:30:55+08:00",
- "generated": "2026-12-02T12:31:04+08:00",
+ "updated": "2026-12-02T12:31:15+08:00",
+ "generated": "2026-12-02T12:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -54,18 +54,12 @@
     "updated": "2026-12-02T09:03:27+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "工作坊報名改回頁面表單",
-    "updated": "2026-12-02T12:16:06+08:00"
+    "state": "done",
+    "task": "官網 12 月工作坊上線",
+    "updated": "2026-12-02T12:31:15+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:50:36+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:51:12+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "generator",
     "state": "working",
     "task": "talk"
+   },
+   {
+    "time": "2026-12-02T12:31:15+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "官網 12 月工作坊上線"
    }
   ]
  },
