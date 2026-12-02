@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:08:38+08:00",
- "generated": "2026-12-02T18:09:04+08:00",
+ "updated": "2026-12-02T18:19:39+08:00",
+ "generated": "2026-12-02T18:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-02T17:00:03+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網12月工作坊：報名改回表單",
-    "updated": "2026-12-02T12:19:35+08:00"
+    "state": "working",
+    "task": "官網工作坊常見問題修改（本機預覽）",
+    "updated": "2026-12-02T18:19:39+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-12-02T13:03:27+08:00"
    },
    "web-deployer": {
-    "state": "done",
-    "task": "官網 12 月工作坊上線",
-    "updated": "2026-12-02T12:31:15+08:00"
+    "state": "working",
+    "task": "工作坊常見問題改寫（訂閱、實體與線上差別）",
+    "updated": "2026-12-02T18:19:06+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:18:03+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫腳本"
-   },
-   {
-    "time": "2026-12-02T17:18:03+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "腳本第2版完成"
-   },
    {
     "time": "2026-12-02T17:18:20+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "generator",
     "state": "working",
     "task": "talk 米娜招生口播 2、3（30 段排隊）"
+   },
+   {
+    "time": "2026-12-02T18:19:06+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "工作坊常見問題改寫（訂閱、實體與線上差別）"
+   },
+   {
+    "time": "2026-12-02T18:19:39+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網工作坊常見問題修改（本機預覽）"
    }
   ]
  },
