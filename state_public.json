@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:33:27+08:00",
- "generated": "2026-12-02T11:35:04+08:00",
+ "updated": "2026-12-02T11:46:52+08:00",
+ "generated": "2026-12-02T11:47:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "米娜口播稿第2版",
-    "updated": "2026-12-02T11:32:17+08:00"
+    "task": "米娜口播定稿",
+    "updated": "2026-12-02T11:46:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -24,9 +24,9 @@
     "updated": "2026-12-02T11:33:27+08:00"
    },
    "storyboarder": {
-    "state": "done",
-    "task": "IG 第二批 6 支靜態分鏡 v1",
-    "updated": "2026-11-29T14:54:36+08:00"
+    "state": "working",
+    "task": "米娜代言口播語音分段",
+    "updated": "2026-12-02T11:46:52+08:00"
    },
    "voice-actor": {
     "state": "done",
@@ -60,36 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T22:29:17+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-01T22:49:33+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "作品展間加方向搖桿（本機樣張）"
-   },
-   {
-    "time": "2026-12-01T22:49:38+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網作品展間加虛擬搖桿"
-   },
-   {
-    "time": "2026-12-01T22:53:58+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "官網作品展間加虛擬搖桿"
-   },
-   {
-    "time": "2026-12-01T22:54:29+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "作品展間搖桿（本機，待上線）"
-   },
    {
     "time": "2026-12-02T03:26:33+08:00",
     "agent": "web-deployer",
@@ -239,6 +209,36 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "第2輪 90 分通過"
+   },
+   {
+    "time": "2026-12-02T11:46:06+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "腳本定稿修改"
+   },
+   {
+    "time": "2026-12-02T11:46:06+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本定稿"
+   },
+   {
+    "time": "2026-12-02T11:46:38+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本定稿"
+   },
+   {
+    "time": "2026-12-02T11:46:52+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "米娜口播定稿"
+   },
+   {
+    "time": "2026-12-02T11:46:52+08:00",
+    "agent": "storyboarder",
+    "state": "working",
+    "task": "米娜代言口播語音分段"
    }
   ]
  },
