@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:46:40+08:00",
- "generated": "2026-12-02T17:47:04+08:00",
+ "updated": "2026-12-02T18:08:38+08:00",
+ "generated": "2026-12-02T18:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-02T17:46:40+08:00"
    },
    "generator": {
-    "state": "done",
-    "task": "米娜口播 8 段對嘴完成（576x1024）",
-    "updated": "2026-12-02T14:53:27+08:00"
+    "state": "working",
+    "task": "talk 米娜招生口播 2、3（30 段排隊）",
+    "updated": "2026-12-02T18:08:38+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:16:39+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本 第2輪"
-   },
-   {
-    "time": "2026-12-02T17:17:40+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 88 分"
-   },
    {
     "time": "2026-12-02T17:18:03+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "voice-actor",
     "state": "done",
     "task": "ap3 配音完成 15 段 30.0 秒"
+   },
+   {
+    "time": "2026-12-02T18:07:59+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "米娜口播題目 2、3 對嘴生成（30 段）"
+   },
+   {
+    "time": "2026-12-02T18:08:38+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "talk 米娜招生口播 2、3（30 段排隊）"
    }
   ]
  },
@@ -275,7 +275,7 @@
     {
      "key": "clips",
      "label": "生成",
-     "done": false
+     "done": true
     },
     {
      "key": "picks",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 5,
+   "done": 6,
    "total": 8,
-   "next": "生成",
-   "waiting": "等待試聽語音",
+   "next": "挑片",
+   "waiting": "等待挑選片段",
    "finished": false
   },
   {
@@ -326,7 +326,7 @@
     {
      "key": "clips",
      "label": "生成",
-     "done": false
+     "done": true
     },
     {
      "key": "picks",
@@ -339,10 +339,10 @@
      "done": false
     }
    ],
-   "done": 5,
+   "done": 6,
    "total": 8,
-   "next": "生成",
-   "waiting": "等待試聽語音",
+   "next": "挑片",
+   "waiting": "等待挑選片段",
    "finished": false
   },
   {
