@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:01:21+08:00",
- "generated": "2026-12-02T17:03:04+08:00",
+ "updated": "2026-12-02T17:10:52+08:00",
+ "generated": "2026-12-02T17:11:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "貼文文案完成",
-    "updated": "2026-12-02T17:01:21+08:00"
+    "state": "working",
+    "task": "寫腳本",
+    "updated": "2026-12-02T17:10:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T12:30:39+08:00",
-    "agent": "generator",
-    "state": "working",
-    "task": "米娜口播第 1 段對嘴測試"
-   },
-   {
-    "time": "2026-12-02T12:30:55+08:00",
-    "agent": "generator",
-    "state": "working",
-    "task": "talk"
-   },
-   {
-    "time": "2026-12-02T12:31:15+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "官網 12 月工作坊上線"
-   },
    {
     "time": "2026-12-02T12:40:31+08:00",
     "agent": "generator",
@@ -239,10 +221,130 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "貼文文案完成"
+   },
+   {
+    "time": "2026-12-02T17:10:30+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "米娜口播題目 2、3 腳本"
+   },
+   {
+    "time": "2026-12-02T17:10:51+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本"
+   },
+   {
+    "time": "2026-12-02T17:10:52+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本"
    }
   ]
  },
  "reels": [
+  {
+   "name": "01_research｜米娜口播 3 個題目（AI Persona 招生）",
+   "mode": "口播",
+   "steps": [
+    {
+     "key": "research",
+     "label": "選題",
+     "done": true
+    },
+    {
+     "key": "script",
+     "label": "腳本",
+     "done": false
+    },
+    {
+     "key": "qa",
+     "label": "品檢",
+     "done": false
+    },
+    {
+     "key": "board",
+     "label": "分鏡",
+     "done": false
+    },
+    {
+     "key": "audio",
+     "label": "配音",
+     "done": false
+    },
+    {
+     "key": "clips",
+     "label": "生成",
+     "done": false
+    },
+    {
+     "key": "picks",
+     "label": "挑片",
+     "done": false
+    },
+    {
+     "key": "final",
+     "label": "成品",
+     "done": false
+    }
+   ],
+   "done": 1,
+   "total": 8,
+   "next": "腳本",
+   "waiting": null,
+   "finished": false
+  },
+  {
+   "name": "01_research｜米娜口播 3 個題目（AI Persona 招生）",
+   "mode": "口播",
+   "steps": [
+    {
+     "key": "research",
+     "label": "選題",
+     "done": true
+    },
+    {
+     "key": "script",
+     "label": "腳本",
+     "done": false
+    },
+    {
+     "key": "qa",
+     "label": "品檢",
+     "done": false
+    },
+    {
+     "key": "board",
+     "label": "分鏡",
+     "done": false
+    },
+    {
+     "key": "audio",
+     "label": "配音",
+     "done": false
+    },
+    {
+     "key": "clips",
+     "label": "生成",
+     "done": false
+    },
+    {
+     "key": "picks",
+     "label": "挑片",
+     "done": false
+    },
+    {
+     "key": "final",
+     "label": "成品",
+     "done": false
+    }
+   ],
+   "done": 1,
+   "total": 8,
+   "next": "腳本",
+   "waiting": null,
+   "finished": false
+  },
   {
    "name": "我是 AI，你叫我寫貼文的時候，我其實在猜",
    "mode": "口播",
@@ -293,57 +395,6 @@
    "next": null,
    "waiting": null,
    "finished": true
-  },
-  {
-   "name": "11/26 AI 全貌轉型工作坊｜米娜口播推廣",
-   "mode": "口播",
-   "steps": [
-    {
-     "key": "research",
-     "label": "選題",
-     "done": true
-    },
-    {
-     "key": "script",
-     "label": "腳本",
-     "done": true
-    },
-    {
-     "key": "qa",
-     "label": "品檢",
-     "done": true
-    },
-    {
-     "key": "board",
-     "label": "分鏡",
-     "done": true
-    },
-    {
-     "key": "audio",
-     "label": "配音",
-     "done": false
-    },
-    {
-     "key": "clips",
-     "label": "生成",
-     "done": false
-    },
-    {
-     "key": "picks",
-     "label": "挑片",
-     "done": false
-    },
-    {
-     "key": "final",
-     "label": "成品",
-     "done": false
-    }
-   ],
-   "done": 4,
-   "total": 8,
-   "next": "配音",
-   "waiting": null,
-   "finished": false
   }
  ]
 }
