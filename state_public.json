@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:07:59+08:00",
- "generated": "2026-12-02T11:09:04+08:00",
+ "updated": "2026-12-02T11:10:43+08:00",
+ "generated": "2026-12-02T11:11:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -9,9 +9,9 @@
     "updated": "2026-11-26T06:17:44+08:00"
    },
    "researcher": {
-    "state": "working",
-    "task": "研究選題",
-    "updated": "2026-12-02T11:07:59+08:00"
+    "state": "done",
+    "task": "研究完成",
+    "updated": "2026-12-02T11:10:43+08:00"
    },
    "scriptwriter": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T18:42:25+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "作品展間：AI影片集錦B版初剪"
-   },
    {
     "time": "2026-12-01T18:43:04+08:00",
     "agent": "editor",
@@ -239,18 +233,24 @@
     "agent": "researcher",
     "state": "working",
     "task": "研究選題"
+   },
+   {
+    "time": "2026-12-02T11:10:43+08:00",
+    "agent": "researcher",
+    "state": "done",
+    "task": "研究完成"
    }
   ]
  },
  "reels": [
   {
-   "name": "新的一支 Reel",
+   "name": "01_research｜米娜口播 3 個題目（AI Persona 招生）",
    "mode": "口播",
    "steps": [
     {
      "key": "research",
      "label": "選題",
-     "done": false
+     "done": true
     },
     {
      "key": "script",
@@ -288,9 +288,9 @@
      "done": false
     }
    ],
-   "done": 0,
+   "done": 1,
    "total": 8,
-   "next": "選題",
+   "next": "腳本",
    "waiting": null,
    "finished": false
   },
