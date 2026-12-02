@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:06:10+08:00",
- "generated": "2026-12-02T11:07:04+08:00",
+ "updated": "2026-12-02T11:07:59+08:00",
+ "generated": "2026-12-02T11:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -9,9 +9,9 @@
     "updated": "2026-11-26T06:17:44+08:00"
    },
    "researcher": {
-    "state": "done",
-    "task": "IG 第二批企劃：國外公式 6 支",
-    "updated": "2026-11-29T11:20:52+08:00"
+    "state": "working",
+    "task": "研究選題",
+    "updated": "2026-12-02T11:07:59+08:00"
    },
    "scriptwriter": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T17:33:05+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "集錦盤點＋三種動態分鏡完成，等待挑"
-   },
-   {
-    "time": "2026-12-01T18:23:28+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "剪 AI 影片集錦 B 軸線版"
-   },
    {
     "time": "2026-12-01T18:42:25+08:00",
     "agent": "editor",
@@ -239,10 +227,73 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：無新留言"
+   },
+   {
+    "time": "2026-12-02T11:07:33+08:00",
+    "agent": "researcher",
+    "state": "working",
+    "task": "米娜代言口播 3 個題目"
+   },
+   {
+    "time": "2026-12-02T11:07:59+08:00",
+    "agent": "researcher",
+    "state": "working",
+    "task": "研究選題"
    }
   ]
  },
  "reels": [
+  {
+   "name": "新的一支 Reel",
+   "mode": "口播",
+   "steps": [
+    {
+     "key": "research",
+     "label": "選題",
+     "done": false
+    },
+    {
+     "key": "script",
+     "label": "腳本",
+     "done": false
+    },
+    {
+     "key": "qa",
+     "label": "品檢",
+     "done": false
+    },
+    {
+     "key": "board",
+     "label": "分鏡",
+     "done": false
+    },
+    {
+     "key": "audio",
+     "label": "配音",
+     "done": false
+    },
+    {
+     "key": "clips",
+     "label": "生成",
+     "done": false
+    },
+    {
+     "key": "picks",
+     "label": "挑片",
+     "done": false
+    },
+    {
+     "key": "final",
+     "label": "成品",
+     "done": false
+    }
+   ],
+   "done": 0,
+   "total": 8,
+   "next": "選題",
+   "waiting": null,
+   "finished": false
+  },
   {
    "name": "11/26 AI 全貌轉型工作坊｜米娜口播推廣",
    "mode": "口播",
