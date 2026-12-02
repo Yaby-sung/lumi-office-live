@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:32:21+08:00",
- "generated": "2026-12-02T11:33:04+08:00",
+ "updated": "2026-12-02T11:33:27+08:00",
+ "generated": "2026-12-02T11:35:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -19,9 +19,9 @@
     "updated": "2026-12-02T11:32:17+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "檢查腳本 第2輪",
-    "updated": "2026-12-02T11:32:21+08:00"
+    "state": "done",
+    "task": "第2輪 90 分通過",
+    "updated": "2026-12-02T11:33:27+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-01T21:05:01+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成"
-   },
-   {
-    "time": "2026-12-01T22:29:07+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-01T22:29:17+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "檢查腳本 第2輪"
+   },
+   {
+    "time": "2026-12-02T11:33:12+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "品檢 90 分"
+   },
+   {
+    "time": "2026-12-02T11:33:27+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "第2輪 90 分通過"
    }
   ]
  },
