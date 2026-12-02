@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:44:43+08:00",
- "generated": "2026-12-02T12:45:04+08:00",
+ "updated": "2026-12-02T12:46:14+08:00",
+ "generated": "2026-12-02T12:47:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -24,9 +24,9 @@
     "updated": "2026-12-02T11:33:27+08:00"
    },
    "storyboarder": {
-    "state": "working",
-    "task": "改口播分鏡表情",
-    "updated": "2026-12-02T12:44:43+08:00"
+    "state": "done",
+    "task": "分鏡完成",
+    "updated": "2026-12-02T12:45:09+08:00"
    },
    "voice-actor": {
     "state": "done",
@@ -34,9 +34,9 @@
     "updated": "2026-12-02T12:25:22+08:00"
    },
    "generator": {
-    "state": "done",
-    "task": "第 1 段對嘴測試",
-    "updated": "2026-12-02T12:41:48+08:00"
+    "state": "working",
+    "task": "talk",
+    "updated": "2026-12-02T12:46:14+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:57:06+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-02T11:57:07+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網工作坊改12月場次（本機預覽）"
-   },
-   {
-    "time": "2026-12-02T11:57:11+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:57:11+08:00",
     "agent": "voice-actor",
@@ -239,6 +221,24 @@
     "agent": "storyboarder",
     "state": "working",
     "task": "改口播分鏡表情"
+   },
+   {
+    "time": "2026-12-02T12:45:09+08:00",
+    "agent": "storyboarder",
+    "state": "done",
+    "task": "分鏡完成"
+   },
+   {
+    "time": "2026-12-02T12:45:37+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "米娜口播 8 段對嘴（新表情、高畫質）"
+   },
+   {
+    "time": "2026-12-02T12:46:14+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "talk"
    }
   ]
  },
