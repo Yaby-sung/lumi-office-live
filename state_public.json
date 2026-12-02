@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:12:25+08:00",
- "generated": "2026-12-02T17:13:04+08:00",
+ "updated": "2026-12-02T17:14:54+08:00",
+ "generated": "2026-12-02T17:15:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "腳本完成",
-    "updated": "2026-12-02T17:12:03+08:00"
+    "state": "working",
+    "task": "寫腳本",
+    "updated": "2026-12-02T17:14:54+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "檢查腳本",
-    "updated": "2026-12-02T17:12:25+08:00"
+    "state": "done",
+    "task": "品檢 79 分",
+    "updated": "2026-12-02T17:14:34+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T12:44:24+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "依台詞重寫表情提示"
-   },
-   {
-    "time": "2026-12-02T12:44:43+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "改口播分鏡表情"
-   },
-   {
-    "time": "2026-12-02T12:45:09+08:00",
-    "agent": "storyboarder",
-    "state": "done",
-    "task": "分鏡完成"
-   },
-   {
-    "time": "2026-12-02T12:45:37+08:00",
-    "agent": "generator",
-    "state": "working",
-    "task": "米娜口播 8 段對嘴（新表情、高畫質）"
-   },
    {
     "time": "2026-12-02T12:46:14+08:00",
     "agent": "generator",
@@ -239,63 +215,36 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "檢查腳本"
+   },
+   {
+    "time": "2026-12-02T17:13:28+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
+   },
+   {
+    "time": "2026-12-02T17:13:48+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本"
+   },
+   {
+    "time": "2026-12-02T17:14:34+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "品檢 79 分"
+   },
+   {
+    "time": "2026-12-02T17:14:54+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本"
    }
   ]
  },
  "reels": [
   {
-   "name": "01_research｜米娜口播 3 個題目（AI Persona 招生）",
-   "mode": "口播",
-   "steps": [
-    {
-     "key": "research",
-     "label": "選題",
-     "done": true
-    },
-    {
-     "key": "script",
-     "label": "腳本",
-     "done": false
-    },
-    {
-     "key": "qa",
-     "label": "品檢",
-     "done": false
-    },
-    {
-     "key": "board",
-     "label": "分鏡",
-     "done": false
-    },
-    {
-     "key": "audio",
-     "label": "配音",
-     "done": false
-    },
-    {
-     "key": "clips",
-     "label": "生成",
-     "done": false
-    },
-    {
-     "key": "picks",
-     "label": "挑片",
-     "done": false
-    },
-    {
-     "key": "final",
-     "label": "成品",
-     "done": false
-    }
-   ],
-   "done": 1,
-   "total": 8,
-   "next": "腳本",
-   "waiting": null,
-   "finished": false
-  },
-  {
-   "name": "你現在看到的我，是一間 AI 辦公室做出來的",
+   "name": "我說話有自己的樣子，因為開口前，我先拿到一份分析",
    "mode": "口播",
    "steps": [
     {
@@ -343,6 +292,57 @@
    "total": 8,
    "next": "品檢",
    "waiting": null,
+   "finished": false
+  },
+  {
+   "name": "你現在看到的我，是一間 AI 辦公室做出來的",
+   "mode": "口播",
+   "steps": [
+    {
+     "key": "research",
+     "label": "選題",
+     "done": true
+    },
+    {
+     "key": "script",
+     "label": "腳本",
+     "done": true
+    },
+    {
+     "key": "qa",
+     "label": "品檢",
+     "done": true
+    },
+    {
+     "key": "board",
+     "label": "分鏡",
+     "done": false
+    },
+    {
+     "key": "audio",
+     "label": "配音",
+     "done": false
+    },
+    {
+     "key": "clips",
+     "label": "生成",
+     "done": false
+    },
+    {
+     "key": "picks",
+     "label": "挑片",
+     "done": false
+    },
+    {
+     "key": "final",
+     "label": "成品",
+     "done": false
+    }
+   ],
+   "done": 3,
+   "total": 8,
+   "next": "分鏡",
+   "waiting": "等待確認腳本",
    "finished": false
   },
   {
