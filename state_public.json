@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:48:39+08:00",
- "generated": "2026-12-02T11:49:04+08:00",
+ "updated": "2026-12-02T11:50:36+08:00",
+ "generated": "2026-12-02T11:51:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -30,8 +30,8 @@
    },
    "voice-actor": {
     "state": "working",
-    "task": "米娜代言口播配音 8 段",
-    "updated": "2026-12-02T11:48:39+08:00"
+    "task": "tts",
+    "updated": "2026-12-02T11:50:36+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,36 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T09:02:36+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-02T09:03:27+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：無新留言"
-   },
-   {
-    "time": "2026-12-02T11:07:33+08:00",
-    "agent": "researcher",
-    "state": "working",
-    "task": "米娜代言口播 3 個題目"
-   },
-   {
-    "time": "2026-12-02T11:07:59+08:00",
-    "agent": "researcher",
-    "state": "working",
-    "task": "研究選題"
-   },
-   {
-    "time": "2026-12-02T11:10:43+08:00",
-    "agent": "researcher",
-    "state": "done",
-    "task": "研究完成"
-   },
    {
     "time": "2026-12-02T11:24:43+08:00",
     "agent": "researcher",
@@ -239,6 +209,36 @@
     "agent": "voice-actor",
     "state": "working",
     "task": "米娜代言口播配音 8 段"
+   },
+   {
+    "time": "2026-12-02T11:49:05+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:49:41+08:00",
+    "agent": "voice-actor",
+    "state": "error",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:49:55+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:50:36+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-02T11:50:36+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
    }
   ]
  },
@@ -270,7 +270,7 @@
     {
      "key": "audio",
      "label": "配音",
-     "done": false
+     "done": true
     },
     {
      "key": "clips",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 4,
+   "done": 5,
    "total": 8,
-   "next": "配音",
-   "waiting": null,
+   "next": "生成",
+   "waiting": "等待試聽語音",
    "finished": false
   },
   {
