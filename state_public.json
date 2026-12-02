@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02T17:30:54+08:00",
- "generated": "2026-12-02T17:31:04+08:00",
+ "generated": "2026-12-02T17:39:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -321,7 +321,7 @@
     {
      "key": "audio",
      "label": "配音",
-     "done": false
+     "done": true
     },
     {
      "key": "clips",
@@ -339,10 +339,10 @@
      "done": false
     }
    ],
-   "done": 4,
+   "done": 5,
    "total": 8,
-   "next": "配音",
-   "waiting": null,
+   "next": "生成",
+   "waiting": "等待試聽語音",
    "finished": false
   },
   {
