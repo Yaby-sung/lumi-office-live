@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:28:23+08:00",
- "generated": "2026-12-02T18:29:04+08:00",
+ "updated": "2026-12-02T18:30:50+08:00",
+ "generated": "2026-12-02T18:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-02T17:00:03+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網工作坊常見問題修改（本機預覽）",
-    "updated": "2026-12-02T18:23:05+08:00"
+    "state": "working",
+    "task": "官網工作坊訂閱說法套建議版（本機預覽）",
+    "updated": "2026-12-02T18:30:50+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:25:08+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "米娜口播題目 2：…"
-   },
    {
     "time": "2026-12-02T17:25:23+08:00",
     "agent": "storyboarder",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "工作坊訂閱說明文案完成"
+   },
+   {
+    "time": "2026-12-02T18:30:50+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "官網工作坊訂閱說法套建議版（本機預覽）"
    }
   ]
  },
