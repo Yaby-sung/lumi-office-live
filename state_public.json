@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:31:15+08:00",
- "generated": "2026-12-02T12:33:04+08:00",
+ "updated": "2026-12-02T12:40:31+08:00",
+ "generated": "2026-12-02T12:41:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-02T12:25:22+08:00"
    },
    "generator": {
-    "state": "working",
+    "state": "done",
     "task": "talk",
-    "updated": "2026-12-02T12:30:55+08:00"
+    "updated": "2026-12-02T12:40:31+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:51:12+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
    {
     "time": "2026-12-02T11:51:12+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "官網 12 月工作坊上線"
+   },
+   {
+    "time": "2026-12-02T12:40:31+08:00",
+    "agent": "generator",
+    "state": "done",
+    "task": "talk"
    }
   ]
  },
