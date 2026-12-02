@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:00:43+08:00",
- "generated": "2026-12-02T12:01:04+08:00",
+ "updated": "2026-12-02T12:06:29+08:00",
+ "generated": "2026-12-02T12:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-01T19:12:01+08:00"
    },
    "analyst": {
-    "state": "working",
+    "state": "done",
     "task": "官網工作坊改12月場次（本機預覽）",
-    "updated": "2026-12-02T11:57:07+08:00"
+    "updated": "2026-12-02T12:05:55+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -54,24 +54,12 @@
     "updated": "2026-12-02T09:03:27+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "官網工作坊改 12 月場次（預覽）",
-    "updated": "2026-12-02T11:56:45+08:00"
+    "state": "done",
+    "task": "官網 12 月工作坊預覽",
+    "updated": "2026-12-02T12:06:29+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T11:32:17+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "米娜口播稿第2輪品檢"
-   },
-   {
-    "time": "2026-12-02T11:32:21+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本 第2輪"
-   },
    {
     "time": "2026-12-02T11:33:12+08:00",
     "agent": "qa-checker",
@@ -239,6 +227,18 @@
     "agent": "voice-actor",
     "state": "working",
     "task": "米娜聲音少氣音試聽比較"
+   },
+   {
+    "time": "2026-12-02T12:05:55+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "官網工作坊改12月場次（本機預覽）"
+   },
+   {
+    "time": "2026-12-02T12:06:29+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "官網 12 月工作坊預覽"
    }
   ]
  },
