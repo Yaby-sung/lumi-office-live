@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:10:52+08:00",
- "generated": "2026-12-02T17:11:04+08:00",
+ "updated": "2026-12-02T17:12:25+08:00",
+ "generated": "2026-12-02T17:13:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫腳本",
-    "updated": "2026-12-02T17:10:52+08:00"
+    "state": "done",
+    "task": "腳本完成",
+    "updated": "2026-12-02T17:12:03+08:00"
    },
    "qa-checker": {
-    "state": "done",
-    "task": "第2輪 90 分通過",
-    "updated": "2026-12-02T11:33:27+08:00"
+    "state": "working",
+    "task": "檢查腳本",
+    "updated": "2026-12-02T17:12:25+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T12:40:31+08:00",
-    "agent": "generator",
-    "state": "done",
-    "task": "talk"
-   },
-   {
-    "time": "2026-12-02T12:41:48+08:00",
-    "agent": "generator",
-    "state": "done",
-    "task": "第 1 段對嘴測試"
-   },
    {
     "time": "2026-12-02T12:44:24+08:00",
     "agent": "storyboarder",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫腳本"
+   },
+   {
+    "time": "2026-12-02T17:12:03+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
+   },
+   {
+    "time": "2026-12-02T17:12:25+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本"
    }
   ]
  },
@@ -295,7 +295,7 @@
    "finished": false
   },
   {
-   "name": "01_research｜米娜口播 3 個題目（AI Persona 招生）",
+   "name": "你現在看到的我，是一間 AI 辦公室做出來的",
    "mode": "口播",
    "steps": [
     {
@@ -306,7 +306,7 @@
     {
      "key": "script",
      "label": "腳本",
-     "done": false
+     "done": true
     },
     {
      "key": "qa",
@@ -339,9 +339,9 @@
      "done": false
     }
    ],
-   "done": 1,
+   "done": 2,
    "total": 8,
-   "next": "腳本",
+   "next": "品檢",
    "waiting": null,
    "finished": false
   },
