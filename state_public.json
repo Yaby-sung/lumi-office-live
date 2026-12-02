@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:46:52+08:00",
- "generated": "2026-12-02T11:47:04+08:00",
+ "updated": "2026-12-02T11:48:39+08:00",
+ "generated": "2026-12-02T11:49:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -24,14 +24,14 @@
     "updated": "2026-12-02T11:33:27+08:00"
    },
    "storyboarder": {
-    "state": "working",
-    "task": "米娜代言口播語音分段",
-    "updated": "2026-12-02T11:46:52+08:00"
+    "state": "done",
+    "task": "分鏡完成",
+    "updated": "2026-12-02T11:48:02+08:00"
    },
    "voice-actor": {
-    "state": "done",
-    "task": "test tts",
-    "updated": "2026-12-01T22:29:17+08:00"
+    "state": "working",
+    "task": "米娜代言口播配音 8 段",
+    "updated": "2026-12-02T11:48:39+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T03:26:33+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "官網頁尾重新設計樣張"
-   },
-   {
-    "time": "2026-12-02T03:26:53+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "官網頁尾重新設計樣張 …"
-   },
-   {
-    "time": "2026-12-02T03:27:26+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "頁尾改版取消（只要改 Services 文字）"
-   },
    {
     "time": "2026-12-02T09:02:36+08:00",
     "agent": "customer-service",
@@ -239,6 +221,24 @@
     "agent": "storyboarder",
     "state": "working",
     "task": "米娜代言口播語音分段"
+   },
+   {
+    "time": "2026-12-02T11:47:06+08:00",
+    "agent": "storyboarder",
+    "state": "working",
+    "task": "寫分鏡"
+   },
+   {
+    "time": "2026-12-02T11:48:02+08:00",
+    "agent": "storyboarder",
+    "state": "done",
+    "task": "分鏡完成"
+   },
+   {
+    "time": "2026-12-02T11:48:39+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "米娜代言口播配音 8 段"
    }
   ]
  },
@@ -265,7 +265,7 @@
     {
      "key": "board",
      "label": "分鏡",
-     "done": false
+     "done": true
     },
     {
      "key": "audio",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 3,
+   "done": 4,
    "total": 8,
-   "next": "分鏡",
-   "waiting": "等待確認腳本",
+   "next": "配音",
+   "waiting": null,
    "finished": false
   },
   {
