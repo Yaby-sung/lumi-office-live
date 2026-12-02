@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:28:53+08:00",
- "generated": "2026-12-02T17:29:04+08:00",
+ "updated": "2026-12-02T17:30:54+08:00",
+ "generated": "2026-12-02T17:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "Threads 文案 12 支完成",
-    "updated": "2026-12-02T17:28:39+08:00"
+    "task": "招生短影片 12 支 Threads 版",
+    "updated": "2026-12-02T17:29:11+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -24,14 +24,14 @@
     "updated": "2026-12-02T17:27:58+08:00"
    },
    "storyboarder": {
-    "state": "working",
-    "task": "寫分鏡",
-    "updated": "2026-12-02T17:28:53+08:00"
+    "state": "done",
+    "task": "題目 3 … 15 段",
+    "updated": "2026-12-02T17:30:12+08:00"
    },
    "voice-actor": {
     "state": "working",
-    "task": "米娜招生口播2 配音生成",
-    "updated": "2026-12-02T17:28:23+08:00"
+    "task": "配音 ap3 題目3",
+    "updated": "2026-12-02T17:30:54+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:13:48+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本"
-   },
-   {
-    "time": "2026-12-02T17:14:34+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 79 分"
-   },
-   {
-    "time": "2026-12-02T17:14:54+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫腳本"
-   },
-   {
-    "time": "2026-12-02T17:15:54+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 72 分"
-   },
    {
     "time": "2026-12-02T17:16:13+08:00",
     "agent": "scriptwriter",
@@ -239,6 +215,30 @@
     "agent": "storyboarder",
     "state": "working",
     "task": "寫分鏡"
+   },
+   {
+    "time": "2026-12-02T17:29:11+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "招生短影片 12 支 Threads 版"
+   },
+   {
+    "time": "2026-12-02T17:29:49+08:00",
+    "agent": "storyboarder",
+    "state": "done",
+    "task": "分鏡完成"
+   },
+   {
+    "time": "2026-12-02T17:30:12+08:00",
+    "agent": "storyboarder",
+    "state": "done",
+    "task": "題目 3 … 15 段"
+   },
+   {
+    "time": "2026-12-02T17:30:54+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "配音 ap3 題目3"
    }
   ]
  },
@@ -265,12 +265,12 @@
     {
      "key": "board",
      "label": "分鏡",
-     "done": false
+     "done": true
     },
     {
      "key": "audio",
      "label": "配音",
-     "done": false
+     "done": true
     },
     {
      "key": "clips",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 3,
+   "done": 5,
    "total": 8,
-   "next": "分鏡",
-   "waiting": "等待確認腳本",
+   "next": "生成",
+   "waiting": "等待試聽語音",
    "finished": false
   },
   {
