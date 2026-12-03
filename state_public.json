@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:37:04+08:00",
- "generated": "2026-12-03T20:37:05+08:00",
+ "updated": "2026-12-03T20:37:24+08:00",
+ "generated": "2026-12-03T20:39:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "working",
-    "task": "線上課錄影腳本 v7：全份順修",
-    "updated": "2026-12-03T20:37:04+08:00"
+    "task": "寫腳本",
+    "updated": "2026-12-03T20:37:24+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T09:35:45+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "米娜題目二、三渲染成片"
-   },
    {
     "time": "2026-12-03T09:35:57+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "線上課錄影腳本 v7：全份順修"
+   },
+   {
+    "time": "2026-12-03T20:37:24+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本"
    }
   ]
  },
