@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:37:24+08:00",
- "generated": "2026-12-03T20:39:05+08:00",
+ "updated": "2026-12-03T20:44:52+08:00",
+ "generated": "2026-12-03T20:45:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫腳本",
-    "updated": "2026-12-03T20:37:24+08:00"
+    "state": "done",
+    "task": "腳本完成",
+    "updated": "2026-12-03T20:44:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T09:35:57+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "米娜口播2 渲染成片"
-   },
    {
     "time": "2026-12-03T09:36:02+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫腳本"
+   },
+   {
+    "time": "2026-12-03T20:44:52+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
    }
   ]
  },
