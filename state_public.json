@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T17:34:41+08:00",
- "generated": "2026-12-03T17:35:05+08:00",
+ "updated": "2026-12-03T19:14:28+08:00",
+ "generated": "2026-12-03T19:15:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "等待講完線上課修改意見",
-    "updated": "2026-12-03T17:34:41+08:00"
+    "state": "working",
+    "task": "改線上課錄影腳本 v6",
+    "updated": "2026-12-03T19:14:28+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T08:29:36+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "米娜題目二、三分鏡樣張，等待確認"
-   },
-   {
-    "time": "2026-12-03T09:02:33+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-03T09:03:46+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "等待講完線上課修改意見"
+   },
+   {
+    "time": "2026-12-03T19:14:06+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課錄影腳本 v6：開場到觀念 B"
+   },
+   {
+    "time": "2026-12-03T19:14:28+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "改線上課錄影腳本 v6"
    }
   ]
  },
