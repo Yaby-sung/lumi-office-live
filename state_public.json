@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T22:54:37+08:00",
- "generated": "2026-12-03T22:55:04+08:00",
+ "updated": "2026-12-03T22:59:50+08:00",
+ "generated": "2026-12-03T23:01:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "錄影腳本v10與若晴示範大腦檔",
-    "updated": "2026-12-03T22:53:58+08:00"
+    "state": "done",
+    "task": "線上課 v10 若晴＋示範大腦檔完成",
+    "updated": "2026-12-03T22:59:50+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T13:04:17+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡 Threads 留言 12/03 13:00"
-   },
-   {
-    "time": "2026-12-03T13:04:31+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成"
-   },
    {
     "time": "2026-12-03T13:11:07+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "課堂網頁 v9 本機改好，等待看"
+   },
+   {
+    "time": "2026-12-03T22:59:18+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "錄影腳本v10與若晴示範檔完成"
+   },
+   {
+    "time": "2026-12-03T22:59:50+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "線上課 v10 若晴＋示範大腦檔完成"
    }
   ]
  },
