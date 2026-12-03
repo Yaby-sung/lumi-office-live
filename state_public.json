@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:43:30+08:00",
- "generated": "2026-12-03T11:25:04+08:00",
+ "updated": "2026-12-03T11:30:04+08:00",
+ "generated": "2026-12-03T11:31:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -40,8 +40,8 @@
    },
    "editor": {
     "state": "done",
-    "task": "米娜口播2 成片完成",
-    "updated": "2026-12-03T10:43:30+08:00"
+    "task": "米娜題目二、三成片完成，等待看",
+    "updated": "2026-12-03T11:30:04+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T18:08:38+08:00",
-    "agent": "generator",
-    "state": "working",
-    "task": "talk 米娜招生口播 2、3（30 段排隊）"
-   },
-   {
-    "time": "2026-12-02T18:19:06+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "工作坊常見問題改寫（訂閱、實體與線上差別）"
-   },
    {
     "time": "2026-12-02T18:19:39+08:00",
     "agent": "analyst",
@@ -239,6 +227,18 @@
     "agent": "editor",
     "state": "done",
     "task": "米娜口播2 成片完成"
+   },
+   {
+    "time": "2026-12-03T11:29:10+08:00",
+    "agent": "editor",
+    "state": "done",
+    "task": "米娜口播 ap3 成片完成"
+   },
+   {
+    "time": "2026-12-03T11:30:04+08:00",
+    "agent": "editor",
+    "state": "done",
+    "task": "米娜題目二、三成片完成，等待看"
    }
   ]
  },
