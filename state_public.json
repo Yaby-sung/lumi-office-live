@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T13:04:31+08:00",
- "generated": "2026-12-03T13:05:04+08:00",
+ "updated": "2026-12-03T13:11:57+08:00",
+ "generated": "2026-12-03T13:13:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "米娜題目二、三貼文文案，等待確認",
-    "updated": "2026-12-03T12:01:45+08:00"
+    "task": "貼文文案定案修改完成",
+    "updated": "2026-12-03T13:11:57+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T08:19:26+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "米娜口播2 分鏡樣張"
-   },
-   {
-    "time": "2026-12-03T08:19:27+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "剪輯：米娜口播 ap3 分鏡樣張"
-   },
    {
     "time": "2026-12-03T08:28:49+08:00",
     "agent": "editor",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-12-03T13:11:07+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "貼文文案定案修改（ap2、ap3）"
+   },
+   {
+    "time": "2026-12-03T13:11:57+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "貼文文案定案修改完成"
    }
   ]
  },
