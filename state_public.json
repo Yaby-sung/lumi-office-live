@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T11:58:39+08:00",
- "generated": "2026-12-03T11:59:04+08:00",
+ "updated": "2026-12-03T12:01:45+08:00",
+ "generated": "2026-12-03T12:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫貼文文案（米娜 ap2、ap3）",
-    "updated": "2026-12-03T11:58:39+08:00"
+    "state": "done",
+    "task": "米娜題目二、三貼文文案，等待確認",
+    "updated": "2026-12-03T12:01:45+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T21:04:31+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "Threads 海巡回覆 2 則草稿"
-   },
-   {
-    "time": "2026-12-02T21:05:12+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "Threads 海巡回覆 2 則草稿"
-   },
    {
     "time": "2026-12-02T21:05:30+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫貼文文案（米娜 ap2、ap3）"
+   },
+   {
+    "time": "2026-12-03T12:01:14+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "貼文文案完成（ap2、ap3）"
+   },
+   {
+    "time": "2026-12-03T12:01:45+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "米娜題目二、三貼文文案，等待確認"
    }
   ]
  },
