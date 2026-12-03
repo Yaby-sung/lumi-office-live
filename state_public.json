@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T21:51:38+08:00",
- "generated": "2026-12-03T21:53:05+08:00",
+ "updated": "2026-12-03T22:31:37+08:00",
+ "generated": "2026-12-03T22:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "線上課錄影腳本 v8 完成",
-    "updated": "2026-12-03T21:51:38+08:00"
+    "state": "working",
+    "task": "剪輯員工拆兩位＋錄影腳本v9",
+    "updated": "2026-12-03T22:31:37+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T11:54:39+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "米娜題目二、三加音樂完成，等待聽"
-   },
-   {
-    "time": "2026-12-03T11:58:34+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "米娜題目二、三貼文文案"
-   },
    {
     "time": "2026-12-03T11:58:39+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "線上課錄影腳本 v8 完成"
+   },
+   {
+    "time": "2026-12-03T22:31:10+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課：剪輯員工拆兩位＋腳本 v9"
+   },
+   {
+    "time": "2026-12-03T22:31:37+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "剪輯員工拆兩位＋錄影腳本v9"
    }
   ]
  },
