@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T03:40:21+08:00",
- "generated": "2026-12-03T03:41:04+08:00",
+ "updated": "2026-12-03T08:18:58+08:00",
+ "generated": "2026-12-03T08:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -39,9 +39,9 @@
     "updated": "2026-12-03T03:40:21+08:00"
    },
    "editor": {
-    "state": "done",
-    "task": "米娜口播成片定稿（說這支過）",
-    "updated": "2026-12-02T17:00:03+08:00"
+    "state": "working",
+    "task": "米娜題目二、三剪輯分鏡",
+    "updated": "2026-12-03T08:18:58+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:27:31+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "米娜口播題目 2 配音"
-   },
    {
     "time": "2026-12-02T17:27:58+08:00",
     "agent": "qa-checker",
@@ -239,6 +233,12 @@
     "agent": "generator",
     "state": "done",
     "task": "talk 米娜招生口播 2、3（30 段完成）"
+   },
+   {
+    "time": "2026-12-03T08:18:58+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "米娜題目二、三剪輯分鏡"
    }
   ]
  },
@@ -280,7 +280,7 @@
     {
      "key": "picks",
      "label": "挑片",
-     "done": false
+     "done": true
     },
     {
      "key": "final",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 6,
+   "done": 7,
    "total": 8,
-   "next": "挑片",
-   "waiting": "等待挑選片段",
+   "next": "成品",
+   "waiting": null,
    "finished": false
   },
   {
@@ -331,7 +331,7 @@
     {
      "key": "picks",
      "label": "挑片",
-     "done": false
+     "done": true
     },
     {
      "key": "final",
@@ -339,10 +339,10 @@
      "done": false
     }
    ],
-   "done": 6,
+   "done": 7,
    "total": 8,
-   "next": "挑片",
-   "waiting": "等待挑選片段",
+   "next": "成品",
+   "waiting": null,
    "finished": false
   },
   {
