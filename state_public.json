@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T21:07:22+08:00",
- "generated": "2026-12-03T21:09:10+08:00",
+ "updated": "2026-12-03T21:46:46+08:00",
+ "generated": "2026-12-03T21:47:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "線上課錄影腳本 v7 完成",
-    "updated": "2026-12-03T20:45:26+08:00"
+    "state": "working",
+    "task": "線上課錄影腳本 v8：品牌資料夾就是辦公室",
+    "updated": "2026-12-03T21:46:46+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T11:51:04+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "米娜口播 ap3 加背景音樂"
-   },
    {
     "time": "2026-12-03T11:51:06+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-12-03T21:46:46+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課錄影腳本 v8：品牌資料夾就是辦公室"
    }
   ]
  },
