@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-03T09:36:02+08:00",
- "generated": "2026-12-03T09:37:04+08:00",
+ "generated": "2026-12-03T10:41:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -336,14 +336,14 @@
     {
      "key": "final",
      "label": "成品",
-     "done": false
+     "done": true
     }
    ],
-   "done": 7,
+   "done": 8,
    "total": 8,
-   "next": "成品",
+   "next": null,
    "waiting": null,
-   "finished": false
+   "finished": true
   },
   {
    "name": "我是 AI，你叫我寫貼文的時候，我其實在猜",
