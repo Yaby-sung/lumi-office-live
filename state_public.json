@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T08:18:58+08:00",
- "generated": "2026-12-03T08:19:04+08:00",
+ "updated": "2026-12-03T08:19:27+08:00",
+ "generated": "2026-12-03T08:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -40,8 +40,8 @@
    },
    "editor": {
     "state": "working",
-    "task": "米娜題目二、三剪輯分鏡",
-    "updated": "2026-12-03T08:18:58+08:00"
+    "task": "剪輯：米娜口播 ap3 分鏡樣張",
+    "updated": "2026-12-03T08:19:27+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:27:58+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 87 分"
-   },
-   {
-    "time": "2026-12-02T17:28:23+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "米娜招生口播2 配音生成"
-   },
    {
     "time": "2026-12-02T17:28:31+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "editor",
     "state": "working",
     "task": "米娜題目二、三剪輯分鏡"
+   },
+   {
+    "time": "2026-12-03T08:19:26+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "米娜口播2 分鏡樣張"
+   },
+   {
+    "time": "2026-12-03T08:19:27+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "剪輯：米娜口播 ap3 分鏡樣張"
    }
   ]
  },
