@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:03:46+08:00",
- "generated": "2026-12-03T09:05:10+08:00",
+ "updated": "2026-12-03T09:07:01+08:00",
+ "generated": "2026-12-03T09:07:06+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "巡 Threads 留言 12/03 09:00",
-    "updated": "2026-12-03T09:03:46+08:00"
+    "state": "done",
+    "task": "巡留言完成",
+    "updated": "2026-12-03T09:07:01+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-02T17:29:49+08:00",
-    "agent": "storyboarder",
-    "state": "done",
-    "task": "分鏡完成"
-   },
-   {
-    "time": "2026-12-02T17:30:12+08:00",
-    "agent": "storyboarder",
-    "state": "done",
-    "task": "題目 3 … 15 段"
-   },
    {
     "time": "2026-12-02T17:30:54+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "working",
     "task": "巡 Threads 留言 12/03 09:00"
+   },
+   {
+    "time": "2026-12-03T09:06:42+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "巡 Threads 留言 12/03 09:00"
+   },
+   {
+    "time": "2026-12-03T09:07:01+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "巡留言完成"
    }
   ]
  },
