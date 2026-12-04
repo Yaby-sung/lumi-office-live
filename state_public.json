@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T08:13:23+08:00",
- "generated": "2026-12-04T08:15:04+08:00",
+ "updated": "2026-12-04T09:02:34+08:00",
+ "generated": "2026-12-04T09:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
-    "state": "done",
-    "task": "巡留言完成",
-    "updated": "2026-12-03T21:07:22+08:00"
+    "state": "working",
+    "task": "巡留言",
+    "updated": "2026-12-04T09:02:34+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T19:14:06+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "線上課錄影腳本 v6：開場到觀念 B"
-   },
    {
     "time": "2026-12-03T19:14:28+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "若晴 Twin 問卷美甲版答案"
+   },
+   {
+    "time": "2026-12-04T09:02:34+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
    }
   ]
  },
