@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T12:17:02+08:00",
- "generated": "2026-12-04T12:17:04+08:00",
+ "updated": "2026-12-04T12:17:46+08:00",
+ "generated": "2026-12-04T12:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "腳本完成：v11 第 2 步改報告 md、頻率、圖卡",
-    "updated": "2026-12-04T12:17:02+08:00"
+    "task": "線上課腳本 v11 追加三項",
+    "updated": "2026-12-04T12:17:46+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T21:07:01+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "Threads 12/3 21:00 留言回覆草稿"
-   },
    {
     "time": "2026-12-03T21:07:22+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "腳本完成：v11 第 2 步改報告 md、頻率、圖卡"
+   },
+   {
+    "time": "2026-12-04T12:17:46+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "線上課腳本 v11 追加三項"
    }
   ]
  },
