@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:04:42+08:00",
- "generated": "2026-12-04T09:05:04+08:00",
+ "updated": "2026-12-04T09:23:35+08:00",
+ "generated": "2026-12-04T09:25:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "若晴 Twin 問卷美甲版答案",
-    "updated": "2026-12-04T08:13:23+08:00"
+    "state": "working",
+    "task": "寫腳本：線上課錄影腳本 v11",
+    "updated": "2026-12-04T09:23:35+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T20:37:04+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "線上課錄影腳本 v7：全份順修"
-   },
-   {
-    "time": "2026-12-03T20:37:24+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫腳本"
-   },
    {
     "time": "2026-12-03T20:44:52+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "done",
     "task": "巡留言完成"
+   },
+   {
+    "time": "2026-12-04T09:23:31+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課腳本 v11：改成 Twin 命名與卷名"
+   },
+   {
+    "time": "2026-12-04T09:23:35+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本：線上課錄影腳本 v11"
    }
   ]
  },
