@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T22:59:50+08:00",
- "generated": "2026-12-03T23:01:04+08:00",
+ "updated": "2026-12-04T08:10:52+08:00",
+ "generated": "2026-12-04T08:11:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "線上課 v10 若晴＋示範大腦檔完成",
-    "updated": "2026-12-03T22:59:50+08:00"
+    "state": "working",
+    "task": "若晴美甲版問卷",
+    "updated": "2026-12-04T08:10:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T13:11:07+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "貼文文案定案修改（ap2、ap3）"
-   },
-   {
-    "time": "2026-12-03T13:11:57+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "貼文文案定案修改完成"
-   },
    {
     "time": "2026-12-03T17:34:24+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "線上課 v10 若晴＋示範大腦檔完成"
+   },
+   {
+    "time": "2026-12-04T08:10:34+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "若晴 Twin 問卷改美甲版答案"
+   },
+   {
+    "time": "2026-12-04T08:10:52+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "若晴美甲版問卷"
    }
   ]
  },
