@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:02:34+08:00",
- "generated": "2026-12-04T09:03:04+08:00",
+ "updated": "2026-12-04T09:04:42+08:00",
+ "generated": "2026-12-04T09:05:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "巡留言",
-    "updated": "2026-12-04T09:02:34+08:00"
+    "state": "done",
+    "task": "巡留言完成",
+    "updated": "2026-12-04T09:04:42+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T19:14:28+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "改線上課錄影腳本 v6"
-   },
-   {
-    "time": "2026-12-03T19:20:37+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "線上課錄影腳本 v6 完成"
-   },
-   {
-    "time": "2026-12-03T19:21:11+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "線上課錄影腳本 v6 前段完成"
-   },
    {
     "time": "2026-12-03T20:37:04+08:00",
     "agent": "scriptwriter",
@@ -239,6 +221,24 @@
     "agent": "customer-service",
     "state": "working",
     "task": "巡留言"
+   },
+   {
+    "time": "2026-12-04T09:03:57+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "回 Threads 海巡回覆 1 則"
+   },
+   {
+    "time": "2026-12-04T09:04:25+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "回 Threads 海巡回覆 1 則"
+   },
+   {
+    "time": "2026-12-04T09:04:42+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "巡留言完成"
    }
   ]
  },
