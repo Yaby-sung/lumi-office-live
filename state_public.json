@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T21:03:05+08:00",
- "generated": "2026-12-05T21:05:04+08:00",
+ "updated": "2026-12-06T09:02:27+08:00",
+ "generated": "2026-12-06T09:03:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -51,7 +51,7 @@
    "customer-service": {
     "state": "idle",
     "task": "巡留言：無新留言",
-    "updated": "2026-12-05T21:03:05+08:00"
+    "updated": "2026-12-06T09:02:27+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T22:53:36+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "線上課 v10：示範改若晴＋示範 SKILL 檔"
-   },
-   {
-    "time": "2026-12-03T22:53:58+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "錄影腳本v10與若晴示範大腦檔"
-   },
    {
     "time": "2026-12-03T22:54:37+08:00",
     "agent": "web-deployer",
@@ -236,6 +224,18 @@
    },
    {
     "time": "2026-12-05T21:03:05+08:00",
+    "agent": "customer-service",
+    "state": "idle",
+    "task": "巡留言：無新留言"
+   },
+   {
+    "time": "2026-12-06T09:01:51+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
+   },
+   {
+    "time": "2026-12-06T09:02:27+08:00",
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：無新留言"
