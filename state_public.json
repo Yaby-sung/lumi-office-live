@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T09:02:27+08:00",
- "generated": "2026-12-06T09:03:05+08:00",
+ "updated": "2026-12-09T21:52:54+08:00",
+ "generated": "2026-12-09T21:53:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-02T18:33:57+08:00"
    },
    "customer-service": {
-    "state": "idle",
-    "task": "巡留言：無新留言",
-    "updated": "2026-12-06T09:02:27+08:00"
+    "state": "working",
+    "task": "巡留言",
+    "updated": "2026-12-09T21:52:54+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-03T22:54:37+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "課堂網頁 v9 本機改好，等待看"
-   },
    {
     "time": "2026-12-03T22:59:18+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：無新留言"
+   },
+   {
+    "time": "2026-12-09T21:52:54+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
    }
   ]
  },
