@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T13:33:05+08:00",
- "generated": "2026-12-10T13:35:04+08:00",
+ "updated": "2026-12-10T13:35:52+08:00",
+ "generated": "2026-12-10T13:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -54,18 +54,12 @@
     "updated": "2026-12-10T13:20:23+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "官網工作坊場次只留 12/22",
-    "updated": "2026-12-10T13:29:35+08:00"
+    "state": "done",
+    "task": "官網場次只留 12/22（本機）",
+    "updated": "2026-12-10T13:35:52+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-04T09:02:34+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-04T09:03:57+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "analyst",
     "state": "done",
     "task": "官網工作坊只留 12/22（本機 commit，未推）"
+   },
+   {
+    "time": "2026-12-10T13:35:52+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "官網場次只留 12/22（本機）"
    }
   ]
  },
