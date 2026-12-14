@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T01:35:49+08:00",
- "generated": "2026-12-14T01:37:04+08:00",
+ "updated": "2026-12-14T08:27:29+08:00",
+ "generated": "2026-12-14T08:29:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "線上課腳本 v11 追加三項",
-    "updated": "2026-12-04T12:17:46+08:00"
+    "state": "working",
+    "task": "寫課程錄影腳本 v12",
+    "updated": "2026-12-14T08:27:29+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-05T21:03:05+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：無新留言"
-   },
-   {
-    "time": "2026-12-06T09:01:51+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-06T09:02:27+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：Chrome 沒連上，沒巡到"
+   },
+   {
+    "time": "2026-12-14T08:27:26+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "線上課錄影腳本 v12：第7步起改成 Claude 直接操作 Chrome 生圖生影片"
+   },
+   {
+    "time": "2026-12-14T08:27:29+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫課程錄影腳本 v12"
    }
   ]
  },
