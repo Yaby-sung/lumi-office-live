@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:27:29+08:00",
- "generated": "2026-12-14T08:29:04+08:00",
+ "updated": "2026-12-14T08:39:57+08:00",
+ "generated": "2026-12-14T08:41:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫課程錄影腳本 v12",
-    "updated": "2026-12-14T08:27:29+08:00"
+    "state": "done",
+    "task": "線上課錄影腳本 v12 完成",
+    "updated": "2026-12-14T08:39:57+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-06T09:02:27+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：無新留言"
-   },
-   {
-    "time": "2026-12-09T21:52:54+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-09T21:53:27+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫課程錄影腳本 v12"
+   },
+   {
+    "time": "2026-12-14T08:39:30+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "課程錄影腳本 v12 完成"
+   },
+   {
+    "time": "2026-12-14T08:39:57+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "線上課錄影腳本 v12 完成"
    }
   ]
  },
