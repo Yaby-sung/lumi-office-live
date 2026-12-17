@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:02:30+08:00",
- "generated": "2026-12-17T13:03:05+08:00",
+ "updated": "2026-12-17T21:02:44+08:00",
+ "generated": "2026-12-17T21:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -51,7 +51,7 @@
    "customer-service": {
     "state": "idle",
     "task": "巡留言：無新留言",
-    "updated": "2026-12-17T13:02:30+08:00"
+    "updated": "2026-12-17T21:02:44+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-14T08:27:26+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "線上課錄影腳本 v12：第7步起改成 Claude 直接操作 Chrome 生圖生影片"
-   },
-   {
-    "time": "2026-12-14T08:27:29+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫課程錄影腳本 v12"
-   },
    {
     "time": "2026-12-14T08:39:30+08:00",
     "agent": "scriptwriter",
@@ -236,6 +224,18 @@
    },
    {
     "time": "2026-12-17T13:02:30+08:00",
+    "agent": "customer-service",
+    "state": "idle",
+    "task": "巡留言：無新留言"
+   },
+   {
+    "time": "2026-12-17T21:01:59+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
+   },
+   {
+    "time": "2026-12-17T21:02:44+08:00",
     "agent": "customer-service",
     "state": "idle",
     "task": "巡留言：無新留言"
