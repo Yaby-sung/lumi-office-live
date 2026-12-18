@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T13:03:48+08:00",
- "generated": "2026-12-18T13:05:04+08:00",
+ "updated": "2026-12-18T21:02:50+08:00",
+ "generated": "2026-12-18T21:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-10T13:33:05+08:00"
    },
    "customer-service": {
-    "state": "idle",
-    "task": "暫停",
-    "updated": "2026-12-18T13:03:48+08:00"
+    "state": "working",
+    "task": "巡留言",
+    "updated": "2026-12-18T21:02:50+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-14T09:04:34+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "AI Persona 留言回覆 1214 0900"
-   },
    {
     "time": "2026-12-14T09:04:57+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "idle",
     "task": "暫停"
+   },
+   {
+    "time": "2026-12-18T21:02:50+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "巡留言"
    }
   ]
  },
