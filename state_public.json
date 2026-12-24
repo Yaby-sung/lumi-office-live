@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T13:04:47+08:00",
- "generated": "2026-12-24T13:05:04+08:00",
+ "updated": "2026-12-24T13:43:27+08:00",
+ "generated": "2026-12-24T13:45:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-21T16:31:25+08:00"
    },
    "analyst": {
-    "state": "done",
-    "task": "官網工作坊只留 12/22（本機 commit，未推）",
-    "updated": "2026-12-10T13:33:05+08:00"
+    "state": "working",
+    "task": "12 月 FB／IG／脆成效分析",
+    "updated": "2026-12-24T13:43:27+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-22T09:21:32+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-22T09:22:01+08:00",
     "agent": "customer-service",
@@ -239,6 +233,12 @@
     "agent": "customer-service",
     "state": "idle",
     "task": ""
+   },
+   {
+    "time": "2026-12-24T13:43:27+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "12 月 FB／IG／脆成效分析"
    }
   ]
  },
