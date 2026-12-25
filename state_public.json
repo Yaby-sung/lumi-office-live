@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:34:50+08:00",
- "generated": "2026-12-25T19:35:04+08:00",
+ "updated": "2026-12-25T19:36:12+08:00",
+ "generated": "2026-12-25T19:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "民宿網站貼文和部落格草稿",
-    "updated": "2026-12-25T19:27:16+08:00"
+    "task": "民宿貼文長短版＋部落格文章，等待確認",
+    "updated": "2026-12-25T19:36:12+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -54,42 +54,12 @@
     "updated": "2026-12-25T13:04:26+08:00"
    },
    "web-deployer": {
-    "state": "working",
-    "task": "民宿文章放進官網（本機）",
-    "updated": "2026-12-25T19:32:57+08:00"
+    "state": "done",
+    "task": "民宿文章＋作品集（本機，等待確認上線）",
+    "updated": "2026-12-25T19:35:41+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-23T21:07:06+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "寫 Threads 留言回覆草稿"
-   },
-   {
-    "time": "2026-12-23T21:07:21+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成"
-   },
-   {
-    "time": "2026-12-24T09:02:15+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-24T09:04:53+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "Threads 留言回覆草稿"
-   },
-   {
-    "time": "2026-12-24T09:07:49+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "Threads 留言回覆草稿"
-   },
    {
     "time": "2026-12-24T09:08:07+08:00",
     "agent": "customer-service",
@@ -239,6 +209,36 @@
     "agent": "web-deployer",
     "state": "working",
     "task": "民宿文章放進官網（本機）"
+   },
+   {
+    "time": "2026-12-25T19:35:10+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "民宿脆短版、IG／FB 長版"
+   },
+   {
+    "time": "2026-12-25T19:35:15+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "民宿貼文加寫短版與長版"
+   },
+   {
+    "time": "2026-12-25T19:35:41+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "民宿文章＋作品集（本機，等待確認上線）"
+   },
+   {
+    "time": "2026-12-25T19:35:47+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "民宿貼文短版與長版完成"
+   },
+   {
+    "time": "2026-12-25T19:36:12+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "民宿貼文長短版＋部落格文章，等待確認"
    }
   ]
  },
