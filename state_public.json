@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:27:43+08:00",
- "generated": "2026-12-25T19:29:04+08:00",
+ "updated": "2026-12-25T19:32:57+08:00",
+ "generated": "2026-12-25T19:33:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -44,9 +44,9 @@
     "updated": "2026-12-21T16:31:25+08:00"
    },
    "analyst": {
-    "state": "working",
+    "state": "done",
     "task": "作品展間新增民宿示範網站（本機）",
-    "updated": "2026-12-25T19:23:59+08:00"
+    "updated": "2026-12-25T19:32:09+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -55,29 +55,11 @@
    },
    "web-deployer": {
     "state": "working",
-    "task": "作品集新增民宿網站（本機）",
-    "updated": "2026-12-25T19:23:51+08:00"
+    "task": "民宿文章放進官網（本機）",
+    "updated": "2026-12-25T19:32:57+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-23T13:05:23+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": ""
-   },
-   {
-    "time": "2026-12-23T21:02:16+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-23T21:06:40+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "寫 Threads 留言回覆草稿"
-   },
    {
     "time": "2026-12-23T21:07:06+08:00",
     "agent": "customer-service",
@@ -239,6 +221,24 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "民宿網站貼文和部落格草稿"
+   },
+   {
+    "time": "2026-12-25T19:32:09+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "作品展間新增民宿示範網站（本機）"
+   },
+   {
+    "time": "2026-12-25T19:32:44+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "作品集新增民宿網站（本機，等待確認上線）"
+   },
+   {
+    "time": "2026-12-25T19:32:57+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "民宿文章放進官網（本機）"
    }
   ]
  },
