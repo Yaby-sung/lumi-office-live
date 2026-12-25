@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:48:27+08:00",
- "generated": "2026-12-25T19:49:04+08:00",
+ "updated": "2026-12-25T19:55:00+08:00",
+ "generated": "2026-12-25T19:55:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "美甲貼文和文章完成",
-    "updated": "2026-12-25T19:48:27+08:00"
+    "task": "美甲貼文長短版＋部落格文章",
+    "updated": "2026-12-25T19:54:50+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -45,8 +45,8 @@
    },
    "analyst": {
     "state": "working",
-    "task": "作品展間加入美甲示範網站",
-    "updated": "2026-12-25T19:45:15+08:00"
+    "task": "美甲文章放進官網、修手機小地圖",
+    "updated": "2026-12-25T19:55:00+08:00"
    },
    "customer-service": {
     "state": "idle",
@@ -55,35 +55,11 @@
    },
    "web-deployer": {
     "state": "working",
-    "task": "作品集新增美甲網站（本機）",
-    "updated": "2026-12-25T19:44:25+08:00"
+    "task": "美甲文章放進官網（本機）＋手機小地圖",
+    "updated": "2026-12-25T19:54:50+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-24T13:43:27+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "12 月 FB／IG／脆成效分析"
-   },
-   {
-    "time": "2026-12-24T13:49:11+08:00",
-    "agent": "analyst",
-    "state": "working",
-    "task": "分析12月社群成效"
-   },
-   {
-    "time": "2026-12-24T13:51:18+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "復盤完成"
-   },
-   {
-    "time": "2026-12-24T13:51:59+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "12 月 FB／IG／脆成效報告"
-   },
    {
     "time": "2026-12-24T21:02:16+08:00",
     "agent": "customer-service",
@@ -239,6 +215,30 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "美甲貼文和文章完成"
+   },
+   {
+    "time": "2026-12-25T19:53:50+08:00",
+    "agent": "analyst",
+    "state": "done",
+    "task": "作品展間加入美甲示範網站"
+   },
+   {
+    "time": "2026-12-25T19:54:50+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "美甲貼文長短版＋部落格文章"
+   },
+   {
+    "time": "2026-12-25T19:54:50+08:00",
+    "agent": "web-deployer",
+    "state": "working",
+    "task": "美甲文章放進官網（本機）＋手機小地圖"
+   },
+   {
+    "time": "2026-12-25T19:55:00+08:00",
+    "agent": "analyst",
+    "state": "working",
+    "task": "美甲文章放進官網、修手機小地圖"
    }
   ]
  },
