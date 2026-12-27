@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:02:05+08:00",
- "generated": "2026-12-27T21:03:04+08:00",
+ "updated": "2026-12-27T21:06:36+08:00",
+ "generated": "2026-12-27T21:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -49,9 +49,9 @@
     "updated": "2026-12-25T20:08:04+08:00"
    },
    "customer-service": {
-    "state": "working",
-    "task": "巡留言",
-    "updated": "2026-12-27T21:02:05+08:00"
+    "state": "done",
+    "task": "巡留言完成",
+    "updated": "2026-12-27T21:06:36+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-25T19:36:12+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "民宿貼文長短版＋部落格文章，等待確認"
-   },
-   {
-    "time": "2026-12-25T19:44:24+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "美甲網站貼文長短版＋部落格文章"
-   },
-   {
-    "time": "2026-12-25T19:44:25+08:00",
-    "agent": "web-deployer",
-    "state": "working",
-    "task": "作品集新增美甲網站（本機）"
-   },
    {
     "time": "2026-12-25T19:45:15+08:00",
     "agent": "analyst",
@@ -239,6 +221,24 @@
     "agent": "customer-service",
     "state": "working",
     "task": "巡留言"
+   },
+   {
+    "time": "2026-12-27T21:05:25+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "整理晚間留言回覆草稿"
+   },
+   {
+    "time": "2026-12-27T21:06:17+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "整理晚間留言回覆草稿"
+   },
+   {
+    "time": "2026-12-27T21:06:36+08:00",
+    "agent": "customer-service",
+    "state": "done",
+    "task": "巡留言完成"
    }
   ]
  },
