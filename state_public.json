@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:04:28+08:00",
- "generated": "2026-12-28T16:05:04+08:00",
+ "updated": "2026-12-28T16:54:46+08:00",
+ "generated": "2026-12-28T16:55:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "腳本完成",
-    "updated": "2026-12-28T15:08:32+08:00"
+    "task": "口播定稿完成",
+    "updated": "2026-12-28T16:54:46+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-25T21:18:21+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "美甲文章＋作品集已上線"
-   },
-   {
-    "time": "2026-12-26T09:02:05+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-26T09:03:57+08:00",
     "agent": "customer-service",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "品檢 72 分"
+   },
+   {
+    "time": "2026-12-28T16:54:11+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "更新口播定稿"
+   },
+   {
+    "time": "2026-12-28T16:54:46+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "口播定稿完成"
    }
   ]
  },
