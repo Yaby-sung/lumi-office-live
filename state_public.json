@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:16:58+08:00",
- "generated": "2026-12-28T17:17:04+08:00",
+ "updated": "2026-12-28T17:18:11+08:00",
+ "generated": "2026-12-28T17:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-28T16:58:50+08:00"
    },
    "voice-actor": {
-    "state": "working",
+    "state": "done",
     "task": "test tts",
-    "updated": "2026-12-28T17:16:58+08:00"
+    "updated": "2026-12-28T17:18:11+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,84 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T16:58:50+08:00",
-    "agent": "storyboarder",
-    "state": "done",
-    "task": "分鏡完成"
-   },
-   {
-    "time": "2026-12-28T17:02:09+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:02:30+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:02:30+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:02:41+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:02:41+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:02:51+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:02:51+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:03:02+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:06:18+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:07:33+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:07:33+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "tts"
-   },
-   {
-    "time": "2026-12-28T17:08:53+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "tts"
-   },
    {
     "time": "2026-12-28T17:08:53+08:00",
     "agent": "voice-actor",
@@ -238,6 +160,84 @@
     "time": "2026-12-28T17:16:58+08:00",
     "agent": "voice-actor",
     "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:09+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:09+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:19+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:19+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:29+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:30+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:40+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:40+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:50+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:17:50+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:18:00+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:18:01+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:18:11+08:00",
+    "agent": "voice-actor",
+    "state": "done",
     "task": "test tts"
    }
   ]
