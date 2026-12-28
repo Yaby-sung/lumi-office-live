@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:14:20+08:00",
- "generated": "2026-12-28T17:15:04+08:00",
+ "updated": "2026-12-28T17:16:58+08:00",
+ "generated": "2026-12-28T17:17:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -29,9 +29,9 @@
     "updated": "2026-12-28T16:58:50+08:00"
    },
    "voice-actor": {
-    "state": "done",
+    "state": "working",
     "task": "test tts",
-    "updated": "2026-12-28T17:14:20+08:00"
+    "updated": "2026-12-28T17:16:58+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T16:58:01+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 81 分"
-   },
    {
     "time": "2026-12-28T16:58:50+08:00",
     "agent": "storyboarder",
@@ -238,6 +232,12 @@
     "time": "2026-12-28T17:14:20+08:00",
     "agent": "voice-actor",
     "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:16:58+08:00",
+    "agent": "voice-actor",
+    "state": "working",
     "task": "test tts"
    }
   ]
