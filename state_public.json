@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28T15:04:39+08:00",
- "generated": "2026-12-28T15:05:04+08:00",
+ "generated": "2026-12-28T15:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -295,58 +295,58 @@
    "finished": false
   },
   {
-   "name": "開口前，我先讀了自己的分析",
+   "name": "新的一支 Reel",
    "mode": "口播",
    "steps": [
     {
      "key": "research",
      "label": "選題",
-     "done": true
+     "done": false
     },
     {
      "key": "script",
      "label": "腳本",
-     "done": true
+     "done": false
     },
     {
      "key": "qa",
      "label": "品檢",
-     "done": true
+     "done": false
     },
     {
      "key": "board",
      "label": "分鏡",
-     "done": true
+     "done": false
     },
     {
      "key": "audio",
      "label": "配音",
-     "done": true
+     "done": false
     },
     {
      "key": "clips",
      "label": "生成",
-     "done": true
+     "done": false
     },
     {
      "key": "picks",
      "label": "挑片",
-     "done": true
+     "done": false
     },
     {
      "key": "final",
      "label": "成品",
-     "done": true
+     "done": false
     }
    ],
-   "done": 8,
+   "done": 0,
    "total": 8,
-   "next": null,
+   "next": "選題",
    "waiting": null,
-   "finished": true
+   "finished": false
   },
   {
-   "name": "你現在看到的我，是一間 AI 辦公室做出來的",
+   "name": "開口前，我先讀了自己的分析",
    "mode": "口播",
    "steps": [
     {
