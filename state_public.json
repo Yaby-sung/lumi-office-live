@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28T20:48:00+08:00",
- "generated": "2026-12-28T20:49:04+08:00",
+ "generated": "2026-12-28T21:27:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -285,10 +285,10 @@
     {
      "key": "final",
      "label": "成品",
-     "done": false
+     "done": true
     }
    ],
-   "done": 5,
+   "done": 6,
    "total": 8,
    "next": "選題",
    "waiting": "等待挑選片段",
