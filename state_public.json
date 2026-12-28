@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T14:20:28+08:00",
- "generated": "2026-12-28T14:21:04+08:00",
+ "updated": "2026-12-28T15:04:39+08:00",
+ "generated": "2026-12-28T15:05:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "示範網站貼文草稿完成",
-    "updated": "2026-12-28T14:18:47+08:00"
+    "state": "working",
+    "task": "寫腳本",
+    "updated": "2026-12-28T15:04:39+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-25T20:08:04+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "美甲文章放進官網、修手機小地圖"
-   },
    {
     "time": "2026-12-25T20:08:41+08:00",
     "agent": "web-deployer",
@@ -239,10 +233,67 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "圖文核對 要改 11 處"
+   },
+   {
+    "time": "2026-12-28T15:04:39+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫腳本"
    }
   ]
  },
  "reels": [
+  {
+   "name": "新的一支 Reel",
+   "mode": "口播",
+   "steps": [
+    {
+     "key": "research",
+     "label": "選題",
+     "done": false
+    },
+    {
+     "key": "script",
+     "label": "腳本",
+     "done": false
+    },
+    {
+     "key": "qa",
+     "label": "品檢",
+     "done": false
+    },
+    {
+     "key": "board",
+     "label": "分鏡",
+     "done": false
+    },
+    {
+     "key": "audio",
+     "label": "配音",
+     "done": false
+    },
+    {
+     "key": "clips",
+     "label": "生成",
+     "done": false
+    },
+    {
+     "key": "picks",
+     "label": "挑片",
+     "done": false
+    },
+    {
+     "key": "final",
+     "label": "成品",
+     "done": false
+    }
+   ],
+   "done": 0,
+   "total": 8,
+   "next": "選題",
+   "waiting": null,
+   "finished": false
+  },
   {
    "name": "開口前，我先讀了自己的分析",
    "mode": "口播",
@@ -296,57 +347,6 @@
   },
   {
    "name": "你現在看到的我，是一間 AI 辦公室做出來的",
-   "mode": "口播",
-   "steps": [
-    {
-     "key": "research",
-     "label": "選題",
-     "done": true
-    },
-    {
-     "key": "script",
-     "label": "腳本",
-     "done": true
-    },
-    {
-     "key": "qa",
-     "label": "品檢",
-     "done": true
-    },
-    {
-     "key": "board",
-     "label": "分鏡",
-     "done": true
-    },
-    {
-     "key": "audio",
-     "label": "配音",
-     "done": true
-    },
-    {
-     "key": "clips",
-     "label": "生成",
-     "done": true
-    },
-    {
-     "key": "picks",
-     "label": "挑片",
-     "done": true
-    },
-    {
-     "key": "final",
-     "label": "成品",
-     "done": true
-    }
-   ],
-   "done": 8,
-   "total": 8,
-   "next": null,
-   "waiting": null,
-   "finished": true
-  },
-  {
-   "name": "我是 AI，你叫我寫貼文的時候，我其實在猜",
    "mode": "口播",
    "steps": [
     {
