@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T18:58:17+08:00",
- "generated": "2026-12-28T18:59:04+08:00",
+ "updated": "2026-12-28T20:47:02+08:00",
+ "generated": "2026-12-28T20:47:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-28T17:24:43+08:00"
    },
    "generator": {
-    "state": "working",
+    "state": "done",
     "task": "talk",
-    "updated": "2026-12-28T18:07:27+08:00"
+    "updated": "2026-12-28T20:47:02+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:19:18+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:19:29+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "editor",
     "state": "done",
     "task": "合成程式備妥，等片段"
+   },
+   {
+    "time": "2026-12-28T20:47:02+08:00",
+    "agent": "generator",
+    "state": "done",
+    "task": "talk"
    }
   ]
  },
