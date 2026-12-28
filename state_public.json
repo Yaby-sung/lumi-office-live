@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T15:04:39+08:00",
- "generated": "2026-12-28T15:07:04+08:00",
+ "updated": "2026-12-28T15:08:57+08:00",
+ "generated": "2026-12-28T15:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫腳本",
-    "updated": "2026-12-28T15:04:39+08:00"
+    "state": "done",
+    "task": "腳本完成",
+    "updated": "2026-12-28T15:08:32+08:00"
    },
    "qa-checker": {
-    "state": "done",
-    "task": "圖文核對 要改 11 處",
-    "updated": "2026-12-28T14:20:28+08:00"
+    "state": "working",
+    "task": "檢查腳本",
+    "updated": "2026-12-28T15:08:57+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-25T20:08:41+08:00",
-    "agent": "web-deployer",
-    "state": "done",
-    "task": "美甲文章＋作品集（本機，等待確認上線）"
-   },
-   {
-    "time": "2026-12-25T21:02:41+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-25T21:04:21+08:00",
     "agent": "customer-service",
@@ -239,12 +227,24 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫腳本"
+   },
+   {
+    "time": "2026-12-28T15:08:32+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
+   },
+   {
+    "time": "2026-12-28T15:08:57+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本"
    }
   ]
  },
  "reels": [
   {
-   "name": "新的一支 Reel",
+   "name": "我覺得以後，自己接案的人都會有自己的網站",
    "mode": "口播",
    "steps": [
     {
@@ -255,7 +255,7 @@
     {
      "key": "script",
      "label": "腳本",
-     "done": false
+     "done": true
     },
     {
      "key": "qa",
@@ -288,7 +288,7 @@
      "done": false
     }
    ],
-   "done": 0,
+   "done": 1,
    "total": 8,
    "next": "選題",
    "waiting": null,
