@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:10:51+08:00",
- "generated": "2026-12-28T17:11:04+08:00",
+ "updated": "2026-12-28T17:14:20+08:00",
+ "generated": "2026-12-28T17:15:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -31,7 +31,7 @@
    "voice-actor": {
     "state": "done",
     "task": "test tts",
-    "updated": "2026-12-28T17:10:51+08:00"
+    "updated": "2026-12-28T17:14:20+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,42 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T15:08:57+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本"
-   },
-   {
-    "time": "2026-12-28T15:14:16+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "品檢 72 分"
-   },
-   {
-    "time": "2026-12-28T16:54:11+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "更新口播定稿"
-   },
-   {
-    "time": "2026-12-28T16:54:46+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "口播定稿完成"
-   },
-   {
-    "time": "2026-12-28T16:57:28+08:00",
-    "agent": "storyboarder",
-    "state": "working",
-    "task": "寫分鏡"
-   },
-   {
-    "time": "2026-12-28T16:57:28+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "檢查腳本"
-   },
    {
     "time": "2026-12-28T16:58:01+08:00",
     "agent": "qa-checker",
@@ -236,6 +200,42 @@
    },
    {
     "time": "2026-12-28T17:10:51+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:13:48+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:13:59+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:13:59+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:14:09+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:14:10+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:14:20+08:00",
     "agent": "voice-actor",
     "state": "done",
     "task": "test tts"
