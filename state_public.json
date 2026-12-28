@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:54:46+08:00",
- "generated": "2026-12-28T16:55:04+08:00",
+ "updated": "2026-12-28T16:58:50+08:00",
+ "generated": "2026-12-28T16:59:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -20,13 +20,13 @@
    },
    "qa-checker": {
     "state": "done",
-    "task": "品檢 72 分",
-    "updated": "2026-12-28T15:14:16+08:00"
+    "task": "品檢 81 分",
+    "updated": "2026-12-28T16:58:01+08:00"
    },
    "storyboarder": {
     "state": "done",
-    "task": "題目 3 … 15 段",
-    "updated": "2026-12-02T17:30:12+08:00"
+    "task": "分鏡完成",
+    "updated": "2026-12-28T16:58:50+08:00"
    },
    "voice-actor": {
     "state": "done",
@@ -60,30 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-26T09:03:57+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": ""
-   },
-   {
-    "time": "2026-12-26T13:02:04+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-26T13:04:27+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成"
-   },
-   {
-    "time": "2026-12-26T21:02:04+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
    {
     "time": "2026-12-26T21:02:52+08:00",
     "agent": "customer-service",
@@ -239,6 +215,30 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "口播定稿完成"
+   },
+   {
+    "time": "2026-12-28T16:57:28+08:00",
+    "agent": "storyboarder",
+    "state": "working",
+    "task": "寫分鏡"
+   },
+   {
+    "time": "2026-12-28T16:57:28+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "檢查腳本"
+   },
+   {
+    "time": "2026-12-28T16:58:01+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "品檢 81 分"
+   },
+   {
+    "time": "2026-12-28T16:58:50+08:00",
+    "agent": "storyboarder",
+    "state": "done",
+    "task": "分鏡完成"
    }
   ]
  },
@@ -265,7 +265,7 @@
     {
      "key": "board",
      "label": "分鏡",
-     "done": false
+     "done": true
     },
     {
      "key": "audio",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 2,
+   "done": 3,
    "total": 8,
    "next": "選題",
-   "waiting": "等待確認腳本",
+   "waiting": null,
    "finished": false
   },
   {
