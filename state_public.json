@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:32:35+08:00",
- "generated": "2026-12-28T17:33:04+08:00",
+ "updated": "2026-12-28T17:47:53+08:00",
+ "generated": "2026-12-28T17:49:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,9 +34,9 @@
     "updated": "2026-12-28T17:24:43+08:00"
    },
    "generator": {
-    "state": "working",
+    "state": "done",
     "task": "talk",
-    "updated": "2026-12-28T17:32:35+08:00"
+    "updated": "2026-12-28T17:47:53+08:00"
    },
    "editor": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:17:50+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:18:00+08:00",
     "agent": "voice-actor",
@@ -238,6 +232,12 @@
     "time": "2026-12-28T17:32:35+08:00",
     "agent": "generator",
     "state": "working",
+    "task": "talk"
+   },
+   {
+    "time": "2026-12-28T17:47:53+08:00",
+    "agent": "generator",
+    "state": "done",
     "task": "talk"
    }
   ]
