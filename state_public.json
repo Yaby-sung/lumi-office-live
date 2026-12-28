@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:58:50+08:00",
- "generated": "2026-12-28T16:59:04+08:00",
+ "updated": "2026-12-28T17:03:02+08:00",
+ "generated": "2026-12-28T17:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -30,8 +30,8 @@
    },
    "voice-actor": {
     "state": "done",
-    "task": "ap3 配音完成 15 段 30.0 秒",
-    "updated": "2026-12-02T17:46:40+08:00"
+    "task": "test tts",
+    "updated": "2026-12-28T17:03:02+08:00"
    },
    "generator": {
     "state": "done",
@@ -60,54 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-26T21:02:52+08:00",
-    "agent": "customer-service",
-    "state": "idle",
-    "task": "巡留言：無待回留言"
-   },
-   {
-    "time": "2026-12-27T09:02:05+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-27T09:05:13+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "寫 3 則 Threads 留言回覆草稿"
-   },
-   {
-    "time": "2026-12-27T09:05:32+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "3 則 Threads 留言回覆草稿完成"
-   },
-   {
-    "time": "2026-12-27T09:05:45+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "巡留言完成"
-   },
-   {
-    "time": "2026-12-27T13:02:05+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "巡留言"
-   },
-   {
-    "time": "2026-12-27T13:04:44+08:00",
-    "agent": "customer-service",
-    "state": "working",
-    "task": "整理 Threads 新留言回覆草稿"
-   },
-   {
-    "time": "2026-12-27T13:05:29+08:00",
-    "agent": "customer-service",
-    "state": "done",
-    "task": "Threads 留言回覆草稿完成，等待確認"
-   },
    {
     "time": "2026-12-27T13:05:47+08:00",
     "agent": "customer-service",
@@ -239,6 +191,54 @@
     "agent": "storyboarder",
     "state": "done",
     "task": "分鏡完成"
+   },
+   {
+    "time": "2026-12-28T17:02:09+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-28T17:02:30+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-28T17:02:30+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-28T17:02:41+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "tts"
+   },
+   {
+    "time": "2026-12-28T17:02:41+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:02:51+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:02:51+08:00",
+    "agent": "voice-actor",
+    "state": "working",
+    "task": "test tts"
+   },
+   {
+    "time": "2026-12-28T17:03:02+08:00",
+    "agent": "voice-actor",
+    "state": "done",
+    "task": "test tts"
    }
   ]
  },
@@ -270,7 +270,7 @@
     {
      "key": "audio",
      "label": "配音",
-     "done": false
+     "done": true
     },
     {
      "key": "clips",
@@ -288,10 +288,10 @@
      "done": false
     }
    ],
-   "done": 3,
+   "done": 4,
    "total": 8,
    "next": "選題",
-   "waiting": null,
+   "waiting": "等待試聽語音",
    "finished": false
   },
   {
