@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T10:30:57+08:00",
- "generated": "2026-12-28T10:31:04+08:00",
+ "updated": "2026-12-28T14:18:47+08:00",
+ "generated": "2026-12-28T14:19:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "美甲貼文長短版＋部落格文章",
-    "updated": "2026-12-25T19:54:50+08:00"
+    "task": "示範網站貼文草稿完成",
+    "updated": "2026-12-28T14:18:47+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-25T19:53:50+08:00",
-    "agent": "analyst",
-    "state": "done",
-    "task": "作品展間加入美甲示範網站"
-   },
-   {
-    "time": "2026-12-25T19:54:50+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "美甲貼文長短版＋部落格文章"
-   },
    {
     "time": "2026-12-25T19:54:50+08:00",
     "agent": "web-deployer",
@@ -239,6 +227,18 @@
     "agent": "analyst",
     "state": "done",
     "task": "復盤完成"
+   },
+   {
+    "time": "2026-12-28T14:17:37+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫示範網站貼文"
+   },
+   {
+    "time": "2026-12-28T14:18:47+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "示範網站貼文草稿完成"
    }
   ]
  },
