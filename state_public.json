@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:47:53+08:00",
- "generated": "2026-12-28T17:49:04+08:00",
+ "updated": "2026-12-28T18:07:30+08:00",
+ "generated": "2026-12-28T18:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -34,14 +34,14 @@
     "updated": "2026-12-28T17:24:43+08:00"
    },
    "generator": {
-    "state": "done",
+    "state": "working",
     "task": "talk",
-    "updated": "2026-12-28T17:47:53+08:00"
+    "updated": "2026-12-28T18:07:27+08:00"
    },
    "editor": {
-    "state": "done",
-    "task": "線上課 16 支重剪完成，待看",
-    "updated": "2026-12-21T16:31:25+08:00"
+    "state": "working",
+    "task": "剪輯",
+    "updated": "2026-12-28T18:07:30+08:00"
    },
    "analyst": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:18:00+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:18:01+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:18:11+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "generator",
     "state": "done",
     "task": "talk"
+   },
+   {
+    "time": "2026-12-28T18:07:27+08:00",
+    "agent": "generator",
+    "state": "working",
+    "task": "talk"
+   },
+   {
+    "time": "2026-12-28T18:07:30+08:00",
+    "agent": "editor",
+    "state": "working",
+    "task": "剪輯"
    }
   ]
  },
