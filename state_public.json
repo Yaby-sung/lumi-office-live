@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T11:47:29+08:00",
- "generated": "2026-12-30T11:49:04+08:00",
+ "updated": "2026-12-31T00:02:14+08:00",
+ "generated": "2026-12-31T00:03:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "建案網站貼文和文章",
-    "updated": "2026-12-30T11:35:34+08:00"
+    "state": "working",
+    "task": "寫兩支短片分鏡",
+    "updated": "2026-12-31T00:02:14+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:24:12+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:24:22+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:24:22+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "web-deployer",
     "state": "done",
     "task": "建案作品和文章上線"
+   },
+   {
+    "time": "2026-12-31T00:01:38+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫 LUMI 貓受訪和時裝秀兩支短片的分鏡"
+   },
+   {
+    "time": "2026-12-31T00:02:14+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫兩支短片分鏡"
    }
   ]
  },
