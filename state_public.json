@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T11:27:02+08:00",
- "generated": "2026-12-30T11:27:05+08:00",
+ "updated": "2026-12-30T11:36:08+08:00",
+ "generated": "2026-12-30T11:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,13 +15,13 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "建案貼文與文章改寫完成",
-    "updated": "2026-12-30T11:25:44+08:00"
+    "task": "建案網站貼文和文章",
+    "updated": "2026-12-30T11:35:34+08:00"
    },
    "qa-checker": {
     "state": "done",
-    "task": "圖文核對 第 2 輪 要改 2 處",
-    "updated": "2026-12-30T11:27:02+08:00"
+    "task": "建案貼文和文章核對",
+    "updated": "2026-12-30T11:35:35+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -55,29 +55,11 @@
    },
    "web-deployer": {
     "state": "done",
-    "task": "美甲文章＋作品集已上線",
-    "updated": "2026-12-25T21:18:21+08:00"
+    "task": "建案作品和文章上線",
+    "updated": "2026-12-30T11:35:35+08:00"
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:23:09+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "小鹿口播配音完成"
-   },
-   {
-    "time": "2026-12-28T17:24:01+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:24:12+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:24:12+08:00",
     "agent": "voice-actor",
@@ -239,6 +221,24 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "圖文核對 第 2 輪 要改 2 處"
+   },
+   {
+    "time": "2026-12-30T11:35:34+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "建案網站貼文和文章"
+   },
+   {
+    "time": "2026-12-30T11:35:35+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "建案貼文和文章核對"
+   },
+   {
+    "time": "2026-12-30T11:35:35+08:00",
+    "agent": "web-deployer",
+    "state": "done",
+    "task": "建案作品和文章上線"
    }
   ]
  },
