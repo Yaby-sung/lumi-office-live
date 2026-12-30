@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T11:24:00+08:00",
- "generated": "2026-12-30T11:25:04+08:00",
+ "updated": "2026-12-30T11:27:02+08:00",
+ "generated": "2026-12-30T11:27:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,14 +14,14 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "改寫建案貼文與文章",
-    "updated": "2026-12-30T11:23:01+08:00"
+    "state": "done",
+    "task": "建案貼文與文章改寫完成",
+    "updated": "2026-12-30T11:25:44+08:00"
    },
    "qa-checker": {
     "state": "done",
-    "task": "圖文核對 要改 8 處",
-    "updated": "2026-12-30T11:23:49+08:00"
+    "task": "圖文核對 第 2 輪 要改 2 處",
+    "updated": "2026-12-30T11:27:02+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:20:21+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:20:21+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:20:31+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:23:09+08:00",
     "agent": "voice-actor",
@@ -239,6 +221,24 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "圖文核對 要改 8 處"
+   },
+   {
+    "time": "2026-12-30T11:25:44+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "建案貼文與文章改寫完成"
+   },
+   {
+    "time": "2026-12-30T11:26:38+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "圖文核對 第 2 輪"
+   },
+   {
+    "time": "2026-12-30T11:27:02+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "圖文核對 第 2 輪 要改 2 處"
    }
   ]
  },
