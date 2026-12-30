@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T11:06:42+08:00",
- "generated": "2026-12-30T11:07:04+08:00",
+ "updated": "2026-12-30T11:08:00+08:00",
+ "generated": "2026-12-30T11:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "建案貼文與文章完成",
-    "updated": "2026-12-30T11:06:42+08:00"
+    "task": "建案貼文和文章初稿完成",
+    "updated": "2026-12-30T11:07:59+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:19:50+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:20:00+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "建案貼文與文章完成"
+   },
+   {
+    "time": "2026-12-30T11:07:59+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "建案貼文和文章初稿完成"
    }
   ]
  },
