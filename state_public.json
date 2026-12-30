@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T00:02:14+08:00",
- "generated": "2026-12-31T00:03:04+08:00",
+ "updated": "2026-12-31T00:09:24+08:00",
+ "generated": "2026-12-31T00:11:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫兩支短片分鏡",
-    "updated": "2026-12-31T00:02:14+08:00"
+    "state": "done",
+    "task": "兩支短片分鏡完成",
+    "updated": "2026-12-31T00:09:24+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:24:22+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:24:32+08:00",
     "agent": "voice-actor",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫兩支短片分鏡"
+   },
+   {
+    "time": "2026-12-31T00:09:24+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "兩支短片分鏡完成"
    }
   ]
  },
