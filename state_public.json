@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T00:09:24+08:00",
- "generated": "2026-12-31T00:11:04+08:00",
+ "updated": "2026-12-31T01:20:45+08:00",
+ "generated": "2026-12-31T01:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -20,8 +20,8 @@
    },
    "qa-checker": {
     "state": "done",
-    "task": "建案貼文和文章核對",
-    "updated": "2026-12-30T11:35:35+08:00"
+    "task": "圖文核對 要改 1 處",
+    "updated": "2026-12-31T01:20:45+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:24:32+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:24:33+08:00",
-    "agent": "voice-actor",
-    "state": "working",
-    "task": "test tts"
-   },
    {
     "time": "2026-12-28T17:24:43+08:00",
     "agent": "voice-actor",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "兩支短片分鏡完成"
+   },
+   {
+    "time": "2026-12-31T01:20:26+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "圖文核對"
+   },
+   {
+    "time": "2026-12-31T01:20:45+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "圖文核對 要改 1 處"
    }
   ]
  },
