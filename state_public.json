@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T16:34:03+08:00",
- "generated": "2026-12-31T16:35:04+08:00",
+ "updated": "2026-12-31T16:35:54+08:00",
+ "generated": "2026-12-31T16:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -19,9 +19,9 @@
     "updated": "2026-12-31T16:32:44+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "圖文核對 電腦配備文章",
-    "updated": "2026-12-31T16:34:03+08:00"
+    "state": "done",
+    "task": "圖文核對 要改 4 處",
+    "updated": "2026-12-31T16:35:54+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T18:22:42+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "剪輯完成"
-   },
    {
     "time": "2026-12-28T18:46:42+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "圖文核對 電腦配備文章"
+   },
+   {
+    "time": "2026-12-31T16:35:54+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "圖文核對 要改 4 處"
    }
   ]
  },
