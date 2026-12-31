@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T09:13:23+08:00",
- "generated": "2026-12-31T09:15:05+08:00",
+ "updated": "2026-12-31T16:26:20+08:00",
+ "generated": "2026-12-31T16:27:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "兩支短片分鏡完成",
-    "updated": "2026-12-31T00:09:24+08:00"
+    "state": "working",
+    "task": "寫電腦配備文章",
+    "updated": "2026-12-31T16:26:20+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:24:43+08:00",
-    "agent": "voice-actor",
-    "state": "done",
-    "task": "test tts"
-   },
-   {
-    "time": "2026-12-28T17:32:35+08:00",
-    "agent": "generator",
-    "state": "working",
-    "task": "talk"
-   },
    {
     "time": "2026-12-28T17:47:53+08:00",
     "agent": "generator",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "圖文核對 要改 1 處"
+   },
+   {
+    "time": "2026-12-31T16:26:12+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫部落格：學 AI 要準備什麼電腦"
+   },
+   {
+    "time": "2026-12-31T16:26:20+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫電腦配備文章"
    }
   ]
  },
