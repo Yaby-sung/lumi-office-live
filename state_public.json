@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T20:33:48+08:00",
- "generated": "2026-12-31T20:35:04+08:00",
+ "updated": "2026-12-31T20:35:41+08:00",
+ "generated": "2026-12-31T20:37:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫跨年短劇提案",
-    "updated": "2026-12-31T20:33:48+08:00"
+    "state": "done",
+    "task": "跨年短劇提案完成",
+    "updated": "2026-12-31T20:35:41+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T20:48:00+08:00",
-    "agent": "editor",
-    "state": "working",
-    "task": "合成成片"
-   },
    {
     "time": "2026-12-28T21:39:32+08:00",
     "agent": "editor",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫跨年短劇提案"
+   },
+   {
+    "time": "2026-12-31T20:35:41+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "跨年短劇提案完成"
    }
   ]
  },
