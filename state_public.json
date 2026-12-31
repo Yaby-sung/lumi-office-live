@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T16:26:20+08:00",
- "generated": "2026-12-31T16:27:04+08:00",
+ "updated": "2026-12-31T16:28:35+08:00",
+ "generated": "2026-12-31T16:29:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫電腦配備文章",
-    "updated": "2026-12-31T16:26:20+08:00"
+    "state": "done",
+    "task": "電腦配備文章初稿完成",
+    "updated": "2026-12-31T16:28:35+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T17:47:53+08:00",
-    "agent": "generator",
-    "state": "done",
-    "task": "talk"
-   },
    {
     "time": "2026-12-28T18:07:27+08:00",
     "agent": "generator",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫電腦配備文章"
+   },
+   {
+    "time": "2026-12-31T16:28:35+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "電腦配備文章初稿完成"
    }
   ]
  },
