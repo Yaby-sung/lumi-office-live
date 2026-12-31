@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T16:38:08+08:00",
- "generated": "2026-12-31T16:39:04+08:00",
+ "updated": "2026-12-31T20:33:48+08:00",
+ "generated": "2026-12-31T20:35:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "電腦配備文章初稿",
-    "updated": "2026-12-31T16:32:44+08:00"
+    "state": "working",
+    "task": "寫跨年短劇提案",
+    "updated": "2026-12-31T20:33:48+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-28T18:58:17+08:00",
-    "agent": "editor",
-    "state": "done",
-    "task": "合成程式備妥，等片段"
-   },
-   {
-    "time": "2026-12-28T20:47:02+08:00",
-    "agent": "generator",
-    "state": "done",
-    "task": "talk"
-   },
    {
     "time": "2026-12-28T20:48:00+08:00",
     "agent": "editor",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "done",
     "task": "電腦配備文章圖文核對"
+   },
+   {
+    "time": "2026-12-31T20:33:37+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "設計跨年祝福短劇"
+   },
+   {
+    "time": "2026-12-31T20:33:48+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫跨年短劇提案"
    }
   ]
  },
