@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T09:01:55+08:00",
- "generated": "2027-01-01T09:03:04+08:00",
+ "updated": "2027-01-01T09:06:59+08:00",
+ "generated": "2027-01-01T09:07:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "寫腳本",
-    "updated": "2027-01-01T09:01:55+08:00"
+    "state": "done",
+    "task": "腳本完成",
+    "updated": "2027-01-01T09:06:59+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-30T11:21:25+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "圖文核對"
-   },
-   {
-    "time": "2026-12-30T11:23:01+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "改寫建案貼文與文章"
-   },
    {
     "time": "2026-12-30T11:23:49+08:00",
     "agent": "qa-checker",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫腳本"
+   },
+   {
+    "time": "2027-01-01T09:05:55+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
+   },
+   {
+    "time": "2027-01-01T09:06:59+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "腳本完成"
    }
   ]
  },
