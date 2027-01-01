@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T09:06:59+08:00",
- "generated": "2027-01-01T09:07:04+08:00",
+ "updated": "2027-01-01T09:07:43+08:00",
+ "generated": "2027-01-01T09:09:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "done",
-    "task": "腳本完成",
-    "updated": "2027-01-01T09:06:59+08:00"
+    "task": "新短劇三個劇情寫好，等待挑",
+    "updated": "2027-01-01T09:07:43+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-30T11:23:49+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "圖文核對 要改 8 處"
-   },
    {
     "time": "2026-12-30T11:25:44+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "腳本完成"
+   },
+   {
+    "time": "2027-01-01T09:07:43+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "新短劇三個劇情寫好，等待挑"
    }
   ]
  },
