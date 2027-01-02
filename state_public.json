@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T13:53:48+08:00",
- "generated": "2027-01-02T13:55:04+08:00",
+ "updated": "2027-01-02T13:56:53+08:00",
+ "generated": "2027-01-02T13:57:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -19,9 +19,9 @@
     "updated": "2027-01-02T13:49:49+08:00"
    },
    "qa-checker": {
-    "state": "working",
-    "task": "圖文核對 1月工作坊貼文",
-    "updated": "2027-01-02T13:53:48+08:00"
+    "state": "done",
+    "task": "核對工作坊貼文的圖和文字",
+    "updated": "2027-01-02T13:55:58+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-31T01:20:45+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "圖文核對 要改 1 處"
-   },
-   {
-    "time": "2026-12-31T16:26:12+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "寫部落格：學 AI 要準備什麼電腦"
-   },
    {
     "time": "2026-12-31T16:26:20+08:00",
     "agent": "scriptwriter",
@@ -239,6 +227,18 @@
     "agent": "qa-checker",
     "state": "working",
     "task": "圖文核對 1月工作坊貼文"
+   },
+   {
+    "time": "2027-01-02T13:55:04+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "圖文核對 要改 9 處"
+   },
+   {
+    "time": "2027-01-02T13:55:58+08:00",
+    "agent": "qa-checker",
+    "state": "done",
+    "task": "核對工作坊貼文的圖和文字"
    }
   ]
  },
