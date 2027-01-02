@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T19:19:05+08:00",
- "generated": "2027-01-02T19:19:05+08:00",
+ "updated": "2027-01-02T19:20:52+08:00",
+ "generated": "2027-01-02T19:21:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "working",
-    "task": "重寫工作坊開課公告的開頭",
-    "updated": "2027-01-02T19:19:05+08:00"
+    "state": "done",
+    "task": "開課公告開頭重寫好",
+    "updated": "2027-01-02T19:20:52+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,24 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-31T16:35:54+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "圖文核對 要改 4 處"
-   },
-   {
-    "time": "2026-12-31T16:38:08+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "電腦配備文章圖文核對"
-   },
-   {
-    "time": "2026-12-31T20:33:37+08:00",
-    "agent": "scriptwriter",
-    "state": "working",
-    "task": "設計跨年祝福短劇"
-   },
    {
     "time": "2026-12-31T20:33:48+08:00",
     "agent": "scriptwriter",
@@ -239,6 +221,24 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "重寫工作坊開課公告的開頭"
+   },
+   {
+    "time": "2027-01-02T19:19:12+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "重寫開課公告"
+   },
+   {
+    "time": "2027-01-02T19:19:41+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "開課公告重寫完成"
+   },
+   {
+    "time": "2027-01-02T19:20:52+08:00",
+    "agent": "scriptwriter",
+    "state": "done",
+    "task": "開課公告開頭重寫好"
    }
   ]
  },
