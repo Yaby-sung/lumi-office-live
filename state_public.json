@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T15:57:02+08:00",
- "generated": "2027-01-02T15:57:04+08:00",
+ "updated": "2027-01-02T19:19:05+08:00",
+ "generated": "2027-01-02T19:19:05+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "5 則工作坊貼文草稿",
-    "updated": "2027-01-02T13:49:49+08:00"
+    "state": "working",
+    "task": "重寫工作坊開課公告的開頭",
+    "updated": "2027-01-02T19:19:05+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-31T16:34:03+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "圖文核對 電腦配備文章"
-   },
    {
     "time": "2026-12-31T16:35:54+08:00",
     "agent": "qa-checker",
@@ -239,6 +233,12 @@
     "agent": "editor",
     "state": "done",
     "task": "工作坊介紹影片已排今晚 20:00、20:30"
+   },
+   {
+    "time": "2027-01-02T19:19:05+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "重寫工作坊開課公告的開頭"
    }
   ]
  },
