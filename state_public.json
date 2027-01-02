@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T09:09:14+08:00",
- "generated": "2027-01-02T09:11:04+08:00",
+ "updated": "2027-01-02T13:45:02+08:00",
+ "generated": "2027-01-02T13:45:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -14,9 +14,9 @@
     "updated": "2026-12-02T11:24:43+08:00"
    },
    "scriptwriter": {
-    "state": "done",
-    "task": "新短劇三個劇情寫好，等待挑",
-    "updated": "2027-01-01T09:07:43+08:00"
+    "state": "working",
+    "task": "寫 1 月工作坊的推廣貼文",
+    "updated": "2027-01-02T13:45:01+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -60,12 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-30T11:27:02+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "圖文核對 第 2 輪 要改 2 處"
-   },
    {
     "time": "2026-12-30T11:35:34+08:00",
     "agent": "scriptwriter",
@@ -239,6 +233,12 @@
     "agent": "storyboarder",
     "state": "done",
     "task": "新短劇分鏡寫好"
+   },
+   {
+    "time": "2027-01-02T13:45:01+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫 1 月工作坊的推廣貼文"
    }
   ]
  },
