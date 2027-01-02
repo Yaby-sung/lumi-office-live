@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T13:45:02+08:00",
- "generated": "2027-01-02T13:45:04+08:00",
+ "updated": "2027-01-02T13:47:05+08:00",
+ "generated": "2027-01-02T13:49:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -15,8 +15,8 @@
    },
    "scriptwriter": {
     "state": "working",
-    "task": "寫 1 月工作坊的推廣貼文",
-    "updated": "2027-01-02T13:45:01+08:00"
+    "task": "寫工作坊貼文草稿",
+    "updated": "2027-01-02T13:47:05+08:00"
    },
    "qa-checker": {
     "state": "done",
@@ -49,9 +49,9 @@
     "updated": "2026-12-28T08:06:10+08:00"
    },
    "customer-service": {
-    "state": "done",
-    "task": "巡留言完成",
-    "updated": "2026-12-27T21:06:36+08:00"
+    "state": "working",
+    "task": "LINE 推播",
+    "updated": "2027-01-02T13:47:05+08:00"
    },
    "web-deployer": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-30T11:35:34+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "建案網站貼文和文章"
-   },
-   {
-    "time": "2026-12-30T11:35:35+08:00",
-    "agent": "qa-checker",
-    "state": "done",
-    "task": "建案貼文和文章核對"
-   },
    {
     "time": "2026-12-30T11:35:35+08:00",
     "agent": "web-deployer",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "working",
     "task": "寫 1 月工作坊的推廣貼文"
+   },
+   {
+    "time": "2027-01-02T13:47:05+08:00",
+    "agent": "customer-service",
+    "state": "working",
+    "task": "LINE 推播"
+   },
+   {
+    "time": "2027-01-02T13:47:05+08:00",
+    "agent": "scriptwriter",
+    "state": "working",
+    "task": "寫工作坊貼文草稿"
    }
   ]
  },
