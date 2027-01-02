@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T13:50:17+08:00",
- "generated": "2027-01-02T13:51:04+08:00",
+ "updated": "2027-01-02T13:53:48+08:00",
+ "generated": "2027-01-02T13:55:04+08:00",
  "status": {
   "agents": {
    "president": {
@@ -19,9 +19,9 @@
     "updated": "2027-01-02T13:49:49+08:00"
    },
    "qa-checker": {
-    "state": "done",
-    "task": "電腦配備文章圖文核對",
-    "updated": "2026-12-31T16:38:08+08:00"
+    "state": "working",
+    "task": "圖文核對 1月工作坊貼文",
+    "updated": "2027-01-02T13:53:48+08:00"
    },
    "storyboarder": {
     "state": "done",
@@ -60,18 +60,6 @@
    }
   },
   "log": [
-   {
-    "time": "2026-12-31T00:09:24+08:00",
-    "agent": "scriptwriter",
-    "state": "done",
-    "task": "兩支短片分鏡完成"
-   },
-   {
-    "time": "2026-12-31T01:20:26+08:00",
-    "agent": "qa-checker",
-    "state": "working",
-    "task": "圖文核對"
-   },
    {
     "time": "2026-12-31T01:20:45+08:00",
     "agent": "qa-checker",
@@ -239,6 +227,18 @@
     "agent": "scriptwriter",
     "state": "done",
     "task": "5 則工作坊貼文草稿"
+   },
+   {
+    "time": "2027-01-02T13:53:41+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "核對工作坊貼文的圖和文字"
+   },
+   {
+    "time": "2027-01-02T13:53:48+08:00",
+    "agent": "qa-checker",
+    "state": "working",
+    "task": "圖文核對 1月工作坊貼文"
    }
   ]
  },
